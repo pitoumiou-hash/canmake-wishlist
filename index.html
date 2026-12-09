@@ -14,7 +14,6 @@
       --soft-pink: #FFE8EE;
       --peach-pink: #F79BB4;
       --deep-rose: #D95B82;
-      --accent-gold: #D49B6A;
       --text-main: #4A383E;
       --text-muted: #8C747C;
       --border-pink: #F8D5DF;
@@ -24,13 +23,7 @@
       --radius-md: 14px;
       --radius-pill: 999px;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Noto Sans TC', 'Noto Sans JP', sans-serif;
       background: linear-gradient(180deg, #FFF5F8 0%, var(--cream-bg) 35%, #FFFDFC 100%);
@@ -38,749 +31,179 @@
       line-height: 1.6;
       min-height: 100vh;
     }
-
     header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(255, 250, 251, 0.92);
-      backdrop-filter: blur(12px);
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255, 250, 251, 0.92); backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-pink);
       box-shadow: 0 4px 16px rgba(217, 91, 130, 0.05);
     }
-
     .header-inner {
-      max-width: 1260px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
+      max-width: 1260px; margin: 0 auto; padding: 14px 20px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
     }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      cursor: pointer;
-    }
-
+    .brand { display: flex; align-items: center; gap: 12px; cursor: pointer; }
     .brand-badge {
-      background: linear-gradient(135deg, #FF8FB1, #E05380);
-      color: #fff;
-      font-family: 'Quicksand', sans-serif;
-      font-weight: 700;
-      font-size: 13px;
-      letter-spacing: 1.2px;
-      padding: 6px 12px;
-      border-radius: var(--radius-pill);
-      box-shadow: 0 4px 10px rgba(224, 83, 128, 0.25);
+      background: linear-gradient(135deg, #FF8FB1, #E05380); color: #fff;
+      font-family: 'Quicksand', sans-serif; font-weight: 700; font-size: 13px;
+      letter-spacing: 1.2px; padding: 6px 12px; border-radius: var(--radius-pill);
     }
-
-    .brand-title {
-      font-family: 'Quicksand', 'Noto Sans TC', sans-serif;
-      font-size: 20px;
-      font-weight: 700;
-      color: var(--deep-rose);
-      letter-spacing: 0.5px;
-    }
-
-    .brand-sub {
-      font-size: 12px;
-      color: var(--text-muted);
-      display: block;
-    }
-
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
+    .brand-title { font-family: 'Quicksand', 'Noto Sans TC', sans-serif; font-size: 20px; font-weight: 700; color: var(--deep-rose); }
+    .brand-sub { font-size: 12px; color: var(--text-muted); display: block; }
+    .header-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .nav-btn {
-      border: 1.5px solid var(--border-pink);
-      background: #fff;
-      color: var(--text-main);
-      padding: 8px 16px;
-      border-radius: var(--radius-pill);
-      font-size: 14px;
-      font-weight: 500;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.2s ease;
+      border: 1.5px solid var(--border-pink); background: #fff; color: var(--text-main);
+      padding: 8px 16px; border-radius: var(--radius-pill); font-size: 14px; font-weight: 500;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: all 0.2s ease;
     }
-
-    .nav-btn:hover {
-      border-color: var(--peach-pink);
-      background: var(--soft-pink);
-    }
-
+    .nav-btn:hover { border-color: var(--peach-pink); background: var(--soft-pink); }
     .nav-btn.active {
-      background: linear-gradient(135deg, #FF8FB1, #E05380);
-      color: #fff;
-      border-color: transparent;
-      box-shadow: 0 4px 12px rgba(224, 83, 128, 0.25);
+      background: linear-gradient(135deg, #FF8FB1, #E05380); color: #fff; border-color: transparent;
     }
-
-    .badge-count {
-      background: #fff;
-      color: var(--deep-rose);
-      font-weight: 700;
-      font-size: 12px;
-      padding: 1px 7px;
-      border-radius: var(--radius-pill);
-    }
-
-    .nav-btn:not(.active) .badge-count {
-      background: var(--soft-pink);
-    }
-
-    .hero {
-      max-width: 1260px;
-      margin: 20px auto 10px;
-      padding: 0 20px;
-    }
-
+    .badge-count { background: #fff; color: var(--deep-rose); font-weight: 700; font-size: 12px; padding: 1px 7px; border-radius: var(--radius-pill); }
+    .nav-btn:not(.active) .badge-count { background: var(--soft-pink); }
+    .hero { max-width: 1260px; margin: 20px auto 10px; padding: 0 20px; }
     .hero-card {
       background: linear-gradient(125deg, #FFE4EC 0%, #FFF2F5 55%, #FCE8DF 100%);
-      border: 1px solid #FAD2DE;
-      border-radius: var(--radius-lg);
-      padding: 24px 28px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      flex-wrap: wrap;
-      box-shadow: var(--shadow-soft);
+      border: 1px solid #FAD2DE; border-radius: var(--radius-lg); padding: 24px 28px;
+      display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; box-shadow: var(--shadow-soft);
     }
-
-    .hero-text h1 {
-      font-size: 22px;
-      color: var(--deep-rose);
-      margin-bottom: 6px;
-    }
-
-    .hero-text p {
-      font-size: 14px;
-      color: var(--text-muted);
-      max-width: 680px;
-    }
-
-    .hero-stats {
-      display: flex;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-
+    .hero-text h1 { font-size: 22px; color: var(--deep-rose); margin-bottom: 6px; }
+    .hero-text p { font-size: 14px; color: var(--text-muted); max-width: 680px; }
+    .hero-stats { display: flex; gap: 14px; flex-wrap: wrap; }
     .stat-pill {
-      background: rgba(255, 255, 255, 0.85);
-      border: 1px solid var(--border-pink);
-      border-radius: var(--radius-md);
-      padding: 10px 16px;
-      text-align: center;
-      min-width: 110px;
+      background: rgba(255, 255, 255, 0.85); border: 1px solid var(--border-pink);
+      border-radius: var(--radius-md); padding: 10px 16px; text-align: center; min-width: 110px;
     }
-
-    .stat-pill span {
-      display: block;
-      font-size: 12px;
-      color: var(--text-muted);
-    }
-
-    .stat-pill strong {
-      font-family: 'Quicksand', sans-serif;
-      font-size: 18px;
-      color: var(--deep-rose);
-    }
-
-    .container {
-      max-width: 1260px;
-      margin: 0 auto;
-      padding: 16px 20px 60px;
-    }
-
+    .stat-pill span { display: block; font-size: 12px; color: var(--text-muted); }
+    .stat-pill strong { font-family: 'Quicksand', sans-serif; font-size: 18px; color: var(--deep-rose); }
+    .container { max-width: 1260px; margin: 0 auto; padding: 16px 20px 60px; }
     .controls-panel {
-      background: #fff;
-      border: 1px solid var(--border-pink);
-      border-radius: var(--radius-lg);
-      padding: 18px;
-      margin-bottom: 20px;
-      box-shadow: var(--shadow-soft);
+      background: #fff; border: 1px solid var(--border-pink); border-radius: var(--radius-lg);
+      padding: 18px; margin-bottom: 20px; box-shadow: var(--shadow-soft);
     }
-
-    .search-sort-row {
-      display: grid;
-      grid-template-columns: 1fr auto auto;
-      gap: 12px;
-      margin-bottom: 14px;
-    }
-
-    @media (max-width: 768px) {
-      .search-sort-row {
-        grid-template-columns: 1fr;
-      }
-    }
-
+    .search-sort-row { display: grid; grid-template-columns: 1fr auto auto; gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 768px) { .search-sort-row { grid-template-columns: 1fr; } }
     .input-box, .select-box {
-      width: 100%;
-      padding: 10px 14px;
-      border: 1.5px solid var(--border-pink);
-      border-radius: var(--radius-md);
-      font-size: 14px;
-      color: var(--text-main);
-      background: #FFFDFD;
-      outline: none;
-      transition: border-color 0.2s;
+      width: 100%; padding: 10px 14px; border: 1.5px solid var(--border-pink);
+      border-radius: var(--radius-md); font-size: 14px; color: var(--text-main); background: #FFFDFD; outline: none;
     }
-
-    .input-box:focus, .select-box:focus {
-      border-color: var(--peach-pink);
-    }
-
-    .category-tabs {
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      padding-bottom: 6px;
-      scrollbar-width: thin;
-    }
-
+    .category-tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; }
     .cat-chip {
-      white-space: nowrap;
-      border: 1px solid var(--border-pink);
-      background: #FFF9FB;
-      color: var(--text-main);
-      padding: 6px 14px;
-      border-radius: var(--radius-pill);
-      font-size: 13px;
-      cursor: pointer;
-      transition: all 0.2s;
+      white-space: nowrap; border: 1px solid var(--border-pink); background: #FFF9FB;
+      color: var(--text-main); padding: 6px 14px; border-radius: var(--radius-pill); font-size: 13px; cursor: pointer;
     }
-
-    .cat-chip:hover {
-      background: var(--soft-pink);
-    }
-
-    .cat-chip.active {
-      background: var(--deep-rose);
-      color: #fff;
-      border-color: var(--deep-rose);
-      font-weight: 500;
-    }
-
-    .product-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-      gap: 20px;
-    }
-
+    .cat-chip.active { background: var(--deep-rose); color: #fff; border-color: var(--deep-rose); font-weight: 500; }
+    .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
     .product-card {
-      background: var(--card-bg);
-      border: 1px solid var(--border-pink);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      box-shadow: var(--shadow-soft);
-      transition: transform 0.22s ease, box-shadow 0.22s ease;
-      display: flex;
-      flex-direction: column;
-      position: relative;
+      background: var(--card-bg); border: 1px solid var(--border-pink); border-radius: var(--radius-lg);
+      overflow: hidden; box-shadow: var(--shadow-soft); transition: transform 0.22s ease, box-shadow 0.22s ease;
+      display: flex; flex-direction: column; position: relative;
     }
-
-    .product-card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-hover);
-    }
-
+    .product-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
     .card-img-wrap {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      background: #FFF7F9;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      cursor: pointer;
-      border-bottom: 1px solid #FCE8EE;
+      position: relative; width: 100%; aspect-ratio: 1 / 1; background: #FFF7F9;
+      display: flex; align-items: center; justify-content: center; overflow: hidden; cursor: pointer; border-bottom: 1px solid #FCE8EE;
     }
-
-    .card-img-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      padding: 14px;
-      transition: transform 0.3s ease;
-    }
-
-    .product-card:hover .card-img-wrap img {
-      transform: scale(1.04);
-    }
-
+    .card-img-wrap img { width: 100%; height: 100%; object-fit: contain; padding: 14px; }
     .cat-badge {
-      position: absolute;
-      top: 12px;
-      left: 12px;
-      background: rgba(255, 255, 255, 0.92);
-      border: 1px solid var(--border-pink);
-      color: var(--deep-rose);
-      font-size: 11px;
-      font-weight: 600;
-      padding: 3px 10px;
-      border-radius: var(--radius-pill);
+      position: absolute; top: 12px; left: 12px; background: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--border-pink); color: var(--deep-rose); font-size: 11px; font-weight: 600;
+      padding: 3px 10px; border-radius: var(--radius-pill);
     }
-
     .custom-badge {
-      position: absolute;
-      bottom: 10px;
-      left: 12px;
-      background: #FFF0D9;
-      color: #A96B2B;
-      font-size: 11px;
-      padding: 2px 8px;
-      border-radius: var(--radius-pill);
+      position: absolute; bottom: 10px; left: 12px; background: #FFF0D9; color: #A96B2B;
+      font-size: 11px; padding: 2px 8px; border-radius: var(--radius-pill);
     }
-
     .fav-btn {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      width: 38px;
-      height: 38px;
-      border-radius: 50%;
-      border: 1px solid var(--border-pink);
-      background: rgba(255, 255, 255, 0.95);
-      color: #D0B8C0;
-      font-size: 19px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      box-shadow: 0 3px 10px rgba(0,0,0,0.06);
-      transition: all 0.2s ease;
-      z-index: 5;
+      position: absolute; top: 10px; right: 10px; width: 38px; height: 38px; border-radius: 50%;
+      border: 1px solid var(--border-pink); background: rgba(255, 255, 255, 0.95); color: #D0B8C0;
+      font-size: 19px; display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 5;
     }
-
-    .fav-btn:hover {
-      transform: scale(1.1);
-    }
-
-    .fav-btn.is-fav {
-      color: #E84375;
-      background: #FFF0F5;
-      border-color: #F79BB4;
-    }
-
-    .card-body {
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-      cursor: pointer;
-    }
-
-    .jp-name {
-      font-family: 'Noto Sans JP', sans-serif;
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--text-main);
-      margin-bottom: 4px;
-      line-height: 1.4;
-    }
-
-    .zh-name {
-      font-size: 13px;
-      color: var(--text-muted);
-      margin-bottom: 10px;
-    }
-
+    .fav-btn.is-fav { color: #E84375; background: #FFF0F5; border-color: #F79BB4; }
+    .card-body { padding: 16px; display: flex; flex-direction: column; flex: 1; cursor: pointer; }
+    .jp-name { font-family: 'Noto Sans JP', sans-serif; font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+    .zh-name { font-size: 13px; color: var(--text-muted); margin-bottom: 10px; }
     .card-footer {
-      margin-top: auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-top: 10px;
-      border-top: 1px dashed #F8DCE4;
+      margin-top: auto; display: flex; align-items: center; justify-content: space-between;
+      padding-top: 10px; border-top: 1px dashed #F8DCE4;
     }
-
-    .price-tag {
-      font-family: 'Quicksand', sans-serif;
-      font-size: 17px;
-      font-weight: 700;
-      color: var(--deep-rose);
-    }
-
-    .price-tax {
-      font-size: 11px;
-      font-weight: 400;
-      color: var(--text-muted);
-    }
-
+    .price-tag { font-family: 'Quicksand', sans-serif; font-size: 17px; font-weight: 700; color: var(--deep-rose); }
+    .price-tax { font-size: 11px; font-weight: 400; color: var(--text-muted); }
     .shade-pill-mini {
-      font-size: 11px;
-      background: var(--soft-pink);
-      color: var(--deep-rose);
-      padding: 3px 9px;
-      border-radius: var(--radius-pill);
-      max-width: 120px;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
+      font-size: 11px; background: var(--soft-pink); color: var(--deep-rose); padding: 3px 9px;
+      border-radius: var(--radius-pill); max-width: 120px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
     }
-
-    .budget-dashboard {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 16px;
-      margin-bottom: 22px;
-    }
-
-    .budget-card {
-      background: #fff;
-      border: 1.5px solid var(--border-pink);
-      border-radius: var(--radius-lg);
-      padding: 18px 20px;
-      box-shadow: var(--shadow-soft);
-    }
-
-    .budget-card.highlight {
-      background: linear-gradient(135deg, #FFF0F5, #FFE4EC);
-      border-color: var(--peach-pink);
-    }
-
-    .budget-label {
-      font-size: 13px;
-      color: var(--text-muted);
-      margin-bottom: 6px;
-    }
-
-    .budget-value {
-      font-family: 'Quicksand', sans-serif;
-      font-size: 24px;
-      font-weight: 700;
-      color: var(--deep-rose);
-    }
-
-    .wishlist-list {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
+    .budget-dashboard { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-bottom: 22px; }
+    .budget-card { background: #fff; border: 1.5px solid var(--border-pink); border-radius: var(--radius-lg); padding: 18px 20px; box-shadow: var(--shadow-soft); }
+    .budget-card.highlight { background: linear-gradient(135deg, #FFF0F5, #FFE4EC); border-color: var(--peach-pink); }
+    .budget-label { font-size: 13px; color: var(--text-muted); margin-bottom: 6px; }
+    .budget-value { font-family: 'Quicksand', sans-serif; font-size: 24px; font-weight: 700; color: var(--deep-rose); }
+    .wishlist-list { display: flex; flex-direction: column; gap: 14px; }
     .wish-item {
-      background: #fff;
-      border: 1px solid var(--border-pink);
-      border-radius: var(--radius-lg);
-      padding: 16px;
-      display: grid;
-      grid-template-columns: auto 84px 1fr auto;
-      align-items: center;
-      gap: 16px;
-      box-shadow: var(--shadow-soft);
-      transition: opacity 0.2s;
+      background: #fff; border: 1px solid var(--border-pink); border-radius: var(--radius-lg); padding: 16px;
+      display: grid; grid-template-columns: auto 84px 1fr auto; align-items: center; gap: 16px; box-shadow: var(--shadow-soft);
     }
-
-    .wish-item.purchased {
-      background: #FAF8F9;
-      opacity: 0.78;
-    }
-
+    .wish-item.purchased { background: #FAF8F9; opacity: 0.78; }
     @media (max-width: 680px) {
-      .wish-item {
-        grid-template-columns: auto 70px 1fr;
-      }
-      .wish-actions {
-        grid-column: 1 / -1;
-        justify-content: flex-end;
-        border-top: 1px dashed var(--border-pink);
-        padding-top: 10px;
-      }
+      .wish-item { grid-template-columns: auto 70px 1fr; }
+      .wish-actions { grid-column: 1 / -1; justify-content: flex-end; border-top: 1px dashed var(--border-pink); padding-top: 10px; }
     }
-
-    .check-purchased {
-      width: 22px;
-      height: 22px;
-      accent-color: var(--deep-rose);
-      cursor: pointer;
-    }
-
-    .wish-thumb {
-      width: 84px;
-      height: 84px;
-      border-radius: var(--radius-md);
-      background: #FFF7F9;
-      border: 1px solid #FCE8EE;
-      object-fit: contain;
-      padding: 6px;
-      cursor: pointer;
-    }
-
-    .wish-info h4 {
-      font-size: 15px;
-      color: var(--text-main);
-      margin-bottom: 2px;
-    }
-
-    .wish-item.purchased .wish-info h4 {
-      text-decoration: line-through;
-      color: var(--text-muted);
-    }
-
-    .wish-meta {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      margin-top: 6px;
-    }
-
-    .wish-shade-select {
-      padding: 4px 10px;
-      border-radius: var(--radius-pill);
-      border: 1px solid var(--border-pink);
-      background: #FFF9FB;
-      font-size: 12px;
-      color: var(--text-main);
-    }
-
-    .wish-actions {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .btn-remove {
-      background: #FFF0F3;
-      color: #D95B82;
-      border: 1px solid #F8C5D4;
-      padding: 6px 12px;
-      border-radius: var(--radius-pill);
-      font-size: 12px;
-      cursor: pointer;
-    }
-
-    .btn-remove:hover {
-      background: #FFE0E7;
-    }
-
+    .check-purchased { width: 22px; height: 22px; accent-color: var(--deep-rose); cursor: pointer; }
+    .wish-thumb { width: 84px; height: 84px; border-radius: var(--radius-md); background: #FFF7F9; border: 1px solid #FCE8EE; object-fit: contain; padding: 6px; cursor: pointer; }
+    .wish-info h4 { font-size: 15px; margin-bottom: 2px; }
+    .wish-item.purchased .wish-info h4 { text-decoration: line-through; color: var(--text-muted); }
+    .wish-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; }
+    .wish-shade-select { padding: 4px 10px; border-radius: var(--radius-pill); border: 1px solid var(--border-pink); background: #FFF9FB; font-size: 12px; }
+    .wish-actions { display: flex; align-items: center; gap: 12px; }
+    .btn-remove { background: #FFF0F3; color: #D95B82; border: 1px solid #F8C5D4; padding: 6px 12px; border-radius: var(--radius-pill); font-size: 12px; cursor: pointer; }
     .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(74, 56, 62, 0.48);
-      backdrop-filter: blur(4px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 200;
+      position: fixed; inset: 0; background: rgba(74, 56, 62, 0.48); backdrop-filter: blur(4px);
+      display: none; align-items: center; justify-content: center; padding: 16px; z-index: 200;
     }
-
-    .modal-backdrop.open {
-      display: flex;
-    }
-
+    .modal-backdrop.open { display: flex; }
     .modal-card {
-      background: #fff;
-      border-radius: 24px;
-      max-width: 780px;
-      width: 100%;
-      max-height: 90vh;
-      overflow-y: auto;
-      border: 1px solid var(--border-pink);
-      box-shadow: 0 20px 50px rgba(74, 56, 62, 0.25);
-      position: relative;
-      padding: 26px;
+      background: #fff; border-radius: 24px; max-width: 780px; width: 100%; max-height: 90vh;
+      overflow-y: auto; border: 1px solid var(--border-pink); position: relative; padding: 26px;
     }
-
     .modal-close {
-      position: sticky;
-      top: 0;
-      float: right;
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      border: 1px solid var(--border-pink);
-      background: #fff;
-      font-size: 18px;
-      cursor: pointer;
-      color: var(--text-main);
-      z-index: 10;
+      position: sticky; top: 0; float: right; width: 36px; height: 36px; border-radius: 50%;
+      border: 1px solid var(--border-pink); background: #fff; font-size: 18px; cursor: pointer; z-index: 10;
     }
-
-    .detail-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.2fr;
-      gap: 24px;
-      align-items: start;
-    }
-
-    @media (max-width: 680px) {
-      .detail-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
+    .detail-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 24px; align-items: start; }
+    @media (max-width: 680px) { .detail-grid { grid-template-columns: 1fr; } }
     .detail-img-box {
-      background: #FFF7F9;
-      border: 1px solid var(--border-pink);
-      border-radius: var(--radius-lg);
-      aspect-ratio: 1 / 1;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 18px;
+      background: #FFF7F9; border: 1px solid var(--border-pink); border-radius: var(--radius-lg);
+      aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; padding: 18px;
     }
-
-    .detail-img-box img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-    }
-
-    .detail-title-jp {
-      font-size: 20px;
-      font-weight: 700;
-      color: var(--text-main);
-      margin: 8px 0 4px;
-    }
-
-    .detail-title-zh {
-      font-size: 15px;
-      color: var(--text-muted);
-      margin-bottom: 12px;
-    }
-
-    .detail-price {
-      font-family: 'Quicksand', sans-serif;
-      font-size: 24px;
-      font-weight: 700;
-      color: var(--deep-rose);
-      margin-bottom: 14px;
-    }
-
-    .shade-selector-title {
-      font-size: 13px;
-      font-weight: 700;
-      margin-bottom: 8px;
-      color: var(--text-main);
-    }
-
-    .shade-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 16px;
-    }
-
+    .detail-img-box img { width: 100%; height: 100%; object-fit: contain; }
+    .detail-title-jp { font-size: 20px; font-weight: 700; margin: 8px 0 4px; }
+    .detail-title-zh { font-size: 15px; color: var(--text-muted); margin-bottom: 12px; }
+    .detail-price { font-family: 'Quicksand', sans-serif; font-size: 24px; font-weight: 700; color: var(--deep-rose); margin-bottom: 14px; }
+    .shade-selector-title { font-size: 13px; font-weight: 700; margin-bottom: 8px; }
+    .shade-list { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
     .shade-btn {
-      border: 1.5px solid var(--border-pink);
-      background: #FFF9FB;
-      color: var(--text-main);
-      padding: 6px 12px;
-      border-radius: var(--radius-pill);
-      font-size: 12px;
-      cursor: pointer;
-      transition: all 0.15s;
+      border: 1.5px solid var(--border-pink); background: #FFF9FB; color: var(--text-main);
+      padding: 6px 12px; border-radius: var(--radius-pill); font-size: 12px; cursor: pointer;
     }
-
-    .shade-btn.selected {
-      background: var(--deep-rose);
-      color: #fff;
-      border-color: var(--deep-rose);
-      font-weight: 600;
-    }
-
-    .detail-desc {
-      background: #FFF9FB;
-      border-radius: var(--radius-md);
-      padding: 12px 14px;
-      font-size: 13px;
-      color: var(--text-main);
-      margin-bottom: 16px;
-      border: 1px solid #FCE8EE;
-    }
-
-    .detail-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
+    .shade-btn.selected { background: var(--deep-rose); color: #fff; border-color: var(--deep-rose); font-weight: 600; }
+    .detail-desc { background: #FFF9FB; border-radius: var(--radius-md); padding: 12px 14px; font-size: 13px; margin-bottom: 16px; border: 1px solid #FCE8EE; }
+    .detail-actions { display: flex; flex-wrap: wrap; gap: 10px; }
     .btn-primary {
-      background: linear-gradient(135deg, #FF8FB1, #E05380);
-      color: #fff;
-      border: none;
-      padding: 11px 20px;
-      border-radius: var(--radius-pill);
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-      box-shadow: 0 4px 12px rgba(224, 83, 128, 0.25);
+      background: linear-gradient(135deg, #FF8FB1, #E05380); color: #fff; border: none;
+      padding: 11px 20px; border-radius: var(--radius-pill); font-size: 14px; font-weight: 600; cursor: pointer;
     }
-
     .btn-secondary {
-      background: #fff;
-      color: var(--deep-rose);
-      border: 1.5px solid var(--peach-pink);
-      padding: 10px 18px;
-      border-radius: var(--radius-pill);
-      font-size: 14px;
-      font-weight: 500;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      cursor: pointer;
+      background: #fff; color: var(--deep-rose); border: 1.5px solid var(--peach-pink);
+      padding: 10px 18px; border-radius: var(--radius-pill); font-size: 14px; text-decoration: none;
+      display: inline-flex; align-items: center; cursor: pointer;
     }
-
-    .form-group {
-      margin-bottom: 14px;
-    }
-
-    .form-group label {
-      display: block;
-      font-size: 13px;
-      font-weight: 600;
-      margin-bottom: 5px;
-      color: var(--text-main);
-    }
-
-    .form-row-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-    }
-
-    @media (max-width: 560px) {
-      .form-row-2 {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    .empty-state {
-      text-align: center;
-      padding: 50px 20px;
-      background: #fff;
-      border: 1px dashed var(--peach-pink);
-      border-radius: var(--radius-lg);
-      color: var(--text-muted);
-    }
-
-    .hidden {
-      display: none !important;
-    }
-
-    footer {
-      text-align: center;
-      padding: 24px 16px;
-      font-size: 12px;
-      color: var(--text-muted);
-      border-top: 1px solid var(--border-pink);
-      background: #FFF9FB;
-    }
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 5px; }
+    .form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    @media (max-width: 560px) { .form-row-2 { grid-template-columns: 1fr; } }
+    .empty-state { text-align: center; padding: 50px 20px; background: #fff; border: 1px dashed var(--peach-pink); border-radius: var(--radius-lg); color: var(--text-muted); }
+    .hidden { display: none !important; }
+    footer { text-align: center; padding: 24px 16px; font-size: 12px; color: var(--text-muted); border-top: 1px solid var(--border-pink); background: #FFF9FB; }
   </style>
 </head>
 <body>
@@ -794,17 +217,12 @@
           <span class="brand-sub">日本現行美妝商品圖鑑 ＆ 個人購物收藏清單</span>
         </div>
       </div>
-
       <div class="header-actions">
-        <button id="tab-catalog" class="nav-btn active" onclick="switchView('catalog')">
-          ✨ 商品圖鑑
-        </button>
+        <button id="tab-catalog" class="nav-btn active" onclick="switchView('catalog')">✨ 商品圖鑑</button>
         <button id="tab-wishlist" class="nav-btn" onclick="switchView('wishlist')">
           💗 我的收藏 <span id="header-fav-count" class="badge-count">0</span>
         </button>
-        <button class="nav-btn" onclick="openFormModal()">
-          ＋ 新增商品
-        </button>
+        <button class="nav-btn" onclick="openFormModal()">＋ 新增商品</button>
       </div>
     </div>
   </header>
@@ -813,7 +231,7 @@
     <div class="hero-card">
       <div class="hero-text">
         <h1>かわいい！に出会える日本彩妝圖鑑</h1>
-        <p>收錄 CANMAKE 日本官網現行熱門與 2026 新款商品。點選卡片可查看完整色號與日圓含稅定價，點擊愛心即可加入個人購物清單並自動試算日圓預算。</p>
+        <p>由 <code>products.json</code> 載入商品資料庫。點選卡片可切換色號查看對應圖片，點擊愛心即可加入收藏清單並自動試算日圓預算。</p>
       </div>
       <div class="hero-stats">
         <div class="stat-pill">
@@ -829,7 +247,6 @@
   </section>
 
   <main class="container">
-
     <section id="view-catalog">
       <div class="controls-panel">
         <div class="search-sort-row">
@@ -840,15 +257,13 @@
             <option value="unfav">僅看：尚未收藏</option>
           </select>
           <select id="sort-select" class="select-box" onchange="renderCatalog()">
-            <option value="default">排序：官網推薦順序</option>
+            <option value="default">排序：預設順序</option>
             <option value="price-asc">價格：由低至高 (¥)</option>
             <option value="price-desc">價格：由高至低 (¥)</option>
           </select>
         </div>
-
         <div id="category-tabs" class="category-tabs"></div>
       </div>
-
       <div id="catalog-grid" class="product-grid"></div>
     </section>
 
@@ -887,10 +302,8 @@
         </div>
         <button class="btn-secondary" onclick="switchView('catalog')">← 返回繼續逛圖鑑</button>
       </div>
-
       <div id="wishlist-container" class="wishlist-list"></div>
     </section>
-
   </main>
 
   <div id="detail-modal" class="modal-backdrop" onclick="closeModalOnBackdrop(event, 'detail-modal')">
@@ -929,7 +342,7 @@
           <input type="text" id="field-shades" class="input-box" placeholder="例：[01]櫻花粉, [02]蜜桃橘" />
         </div>
         <div class="form-group">
-          <label>商品圖片網址（選填，留空將自動產生日系美妝插畫圖）</label>
+          <label>商品圖片網址（選填）</label>
           <input type="url" id="field-image" class="input-box" placeholder="https://www.canmake.com/..." />
         </div>
         <div class="form-group">
@@ -938,7 +351,7 @@
         </div>
         <div class="form-group">
           <label>商品介紹</label>
-          <textarea id="field-desc" class="input-box" rows="3" placeholder="輸入商品特色、妝感或購買筆記..."></textarea>
+          <textarea id="field-desc" class="input-box" rows="3"></textarea>
         </div>
         <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:18px;">
           <button type="button" class="btn-secondary" onclick="closeModal('form-modal')">取消</button>
@@ -949,448 +362,18 @@
   </div>
 
   <footer>
-    <p>CANMAKE BEAUTY COLLECTION｜資料參考自 CANMAKE 日本官方網站 (canmake.com)，售價皆為日本官方含稅參考價 (税込)。</p>
-    <p style="margin-top:4px;">所有收藏、已購入勾選、選定色號與自訂商品皆自動保存於您的瀏覽器 localStorage 中。</p>
+    <p>CANMAKE BEAUTY COLLECTION｜商品清單由 <code>products.json</code> 載入，售價皆為日本官方含稅參考價 (税込)。</p>
   </footer>
 
   <script>
     const CATEGORIES = [
-      "全部商品",
-      "底妝",
-      "遮瑕",
-      "蜜粉",
-      "腮紅",
-      "修容／打亮",
-      "眼影",
-      "眼線",
-      "睫毛膏",
-      "眉彩",
-      "唇彩",
-      "指甲油",
-      "香氛",
-      "其他商品"
+      "全部商品", "底妝", "遮瑕", "蜜粉", "腮紅", "修容／打亮",
+      "眼影", "眼線", "睫毛膏", "眉彩", "唇彩", "指甲油", "香氛", "其他商品"
     ];
 
-    const OFFICIAL_PRODUCTS = [
-      {
-        id: "cm-001",
-        jpName: "フィットグロウクッション",
-        zhName: "水潤光澤氣墊粉餅 (SPF50+ PA+++)",
-        category: "底妝",
-        price: 1650,
-        shades: ["[02]ナチュラル", "[03]ピンクナチュラル", "[04]ニュートラルベージュ"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/A02_190_common_img_01.jpg",
-        url: "https://www.canmake.com/item/detail/fit-glow-cushion/",
-        desc: "打造水潤透明光澤肌的氣墊粉餅，高防曬係數 SPF50+・PA+++，緊密服貼不易暗沉（補充蕊官方售價 ¥1,430）。"
-      },
-      {
-        id: "cm-002",
-        jpName: "モイストプリズムプライマー",
-        zhName: "水光稜鏡保濕妝前乳",
-        category: "底妝",
-        price: 990,
-        shades: ["[01]ライトベージュ"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/A06_186_col01_img_01.jpg",
-        url: "https://www.canmake.com/item/detail/moist-prism-primer/",
-        desc: "添加美容液保濕成分與細緻珠光，自然提亮膚色並修飾毛孔，打造立體光澤底妝。"
-      },
-      {
-        id: "cm-003",
-        jpName: "マーメイドスキンジェルUV",
-        zhName: "美人魚水潤防曬凝露 (妝前乳)",
-        category: "底妝",
-        price: 770,
-        shades: ["[01]透明"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/A06_67_col01_img_00-2.jpg",
-        url: "https://www.canmake.com/item/detail/mermaid-skin-gel-uv/",
-        desc: "水感化開的防曬保濕凝露，兼具高防曬係數與化粧下地機能，洗面乳即可卸除。"
-      },
-      {
-        id: "cm-004",
-        jpName: "ポアレスエアリーベース",
-        zhName: "毛孔隱形輕透妝前慕斯",
-        category: "底妝",
-        price: 770,
-        shades: ["[01]ピュアホワイト"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/A06_108_common_img_01.jpg",
-        url: "https://www.canmake.com/item/detail/poreless-airy-base/",
-        desc: "舒芙蕾般輕盈質地，撫平毛孔與肌膚凹凸，帶來柔焦霧面與提亮效果。"
-      },
-      {
-        id: "cm-005",
-        jpName: "カラーミキシングコンシーラー",
-        zhName: "全方位三色調色遮瑕盤",
-        category: "遮瑕",
-        price: 825,
-        shades: ["[01]ライトベージュ"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col01_img_01.jpg",
-        url: "https://www.canmake.com/item/detail/color-mixing-concealer/",
-        desc: "集結亮色、自然色與深色三格遮瑕膏，附調色格與雙頭刷具，可自由調出最適合黑眼圈與痘印的色調。"
-      },
-      {
-        id: "cm-006",
-        jpName: "アイバッグコンシーラー",
-        zhName: "淚袋專用細芯遮瑕筆",
-        category: "遮瑕",
-        price: 715,
-        shades: ["[01]イエローベージュ", "[02]ピンクベージュ", "[04]フォギーローズ"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col01_img_00.jpg",
-        url: "https://www.canmake.com/item/detail/eye-bags-concealer/",
-        desc: "3mm 極細筆芯設計，精準描繪自然澎潤的原生感臥蠶，抗水抗汗抗皮脂。"
-      },
-      {
-        id: "cm-007",
-        jpName: "エアリーカバーフィットコンシーラー",
-        zhName: "輕盈高遮瑕服貼遮瑕液 (2026新款)",
-        category: "遮瑕",
-        price: 880,
-        shades: ["[01]ライトベージュ"],
-        image: "https://www.canmake.com/wp-content/uploads/2026/04/Airy-Cover-Fit-Concealer-01__RGB.jpg",
-        url: "https://www.canmake.com/item/detail/airy-cover-fit-concealer/",
-        desc: "2026 年発売新款遮瑕液，兼具輕薄不厚重與高遮瑕服貼度，長時間維持無瑕妝效。"
-      },
-      {
-        id: "cm-008",
-        jpName: "マシュマロフィニッシュパウダー",
-        zhName: "棉花糖蜜粉餅",
-        category: "蜜粉",
-        price: 1034,
-        shades: ["[MO]マットオークル"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMO_img_01.jpg",
-        url: "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
-        desc: "CANMAKE 經典熱銷蜜粉餅，如棉花糖般柔霧細緻，修飾毛孔與油光（補充蕊官方售價 ¥770）。"
-      },
-      {
-        id: "cm-009",
-        jpName: "イルミネイティングフィニッシュパウダー ～Abloom～",
-        zhName: "透亮光澤五色蜜粉餅 ～Abloom～",
-        category: "蜜粉",
-        price: 1034,
-        shades: ["[01]ハイドレンジアガーデン"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMO_img_01.jpg",
-        url: "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom/",
-        desc: "五色校色提亮蜜粉餅，混刷能提升透明感並賦予細膩光澤肌（另有限定貝殼外盒版，補充蕊 ¥770）。"
-      },
-      {
-        id: "cm-010",
-        jpName: "クリアヴェールセッティングパウダー",
-        zhName: "清透薄紗定妝蜜粉 (2026新款)",
-        category: "蜜粉",
-        price: 1078,
-        shades: ["[01]ミスティッククリア"],
-        image: "https://www.canmake.com/wp-content/uploads/2026/03/CVSP_RGB.jpg",
-        url: "https://www.canmake.com/item/detail/clear-veil-setting-powder/",
-        desc: "2026 年登場透明感定妝蜜粉，無珠光卻能保留底妝自然光澤，防油光脫妝且含 8 種保濕成分。"
-      },
-      {
-        id: "cm-011",
-        jpName: "パウダーチークス",
-        zhName: "愛心浮雕單色腮紅",
-        category: "腮紅",
-        price: 660,
-        shades: ["[P01]パワフルピンク", "[P02]リトルシャイピンク", "[P03]チアフルピーチ", "[P05]クラッシーモーヴピンク", "[P06]ジューシーコーラル", "[P40thx]キューティーベリー"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/83cad52c8f05cd835503ec0ada6b83af.jpg",
-        url: "https://www.canmake.com/item/detail/powder-cheeks/",
-        desc: "愛心壓紋設計搭配豐厚柔軟腮紅刷，清透顯色並帶有細膩光澤感，單獨使用時洗面乳即可卸除。"
-      },
-      {
-        id: "cm-012",
-        jpName: "グロウフルールチークス",
-        zhName: "花漾戀愛修容組 (五色花瓣腮紅)",
-        category: "腮紅",
-        price: 880,
-        shades: ["[01]ピーチフルール", "[02]アプリコットフルール", "[17]いちごミルクフルール", "[18]ももホイップフルール", "[19]さくらんぼソーダフルール", "[20]バニラローズフルール"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/B00_72_col01_img_01.jpg",
-        url: "https://www.canmake.com/item/detail/glow-fleur-cheeks/",
-        desc: "粉質濕潤服貼不飛粉，五色花瓣漸層打造水潤透明血色感與柔焦毛孔效果。"
-      },
-      {
-        id: "cm-013",
-        jpName: "クリームチーク",
-        zhName: "腮紅霜",
-        category: "腮紅",
-        price: 638,
-        shades: ["[05]スウィートアプリコット", "[16]アーモンドテラコッタ", "[21]タンジェリンティー", "[23]キューピッドピンク", "[24]ピーチムース", "[25]さくらんぼホイップ"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/10/B00_69_col05_img_00.jpg",
-        url: "https://www.canmake.com/item/detail/cream-cheek/",
-        desc: "塗抹瞬間由霜狀化為乾爽粉感，彷彿從肌底透出的自然紅潤感，持色度極佳。"
-      },
-      {
-        id: "cm-014",
-        jpName: "むにゅっとハイライター",
-        zhName: "生巧水光打亮霜",
-        category: "修容／打亮",
-        price: 638,
-        shades: ["[01]ムーンライトジェム", "[02]ローズクォーツ", "[03]ウォームルチル", "[04]ブルートパーズ", "[05]アメジストブルーム", "[06]ピンクトパーズ"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col01_img_01-1.jpg",
-        url: "https://www.canmake.com/item/detail/munyutto-highlighter/",
-        desc: "Q彈軟糯的生巧質地，推開後乾爽不黏膩，高密度細膩偏光珠光打造水光感立體五官。"
-      },
-      {
-        id: "cm-015",
-        jpName: "スタールミエールハイライター",
-        zhName: "星璨光透液態打亮 (2026新款)",
-        category: "修容／打亮",
-        price: 880,
-        shades: ["[01]スターライト"],
-        image: "https://www.canmake.com/wp-content/uploads/2026/07/Star-Lumiere-Highlighter-01_RGB.jpg",
-        url: "https://www.canmake.com/item/detail/star-lumiere-highlighter/",
-        desc: "2026 年新款液態打亮，輕點於顴骨與鼻樑即可呈現透明清澈的星光感。"
-      },
-      {
-        id: "cm-016",
-        jpName: "シェーディングパウダー",
-        zhName: "小顏修容餅",
-        category: "修容／打亮",
-        price: 748,
-        shades: ["[01]デニッシュブラウン"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col01_img_01-1.jpg",
-        url: "https://www.canmake.com/item/detail/shading-powder/",
-        desc: "自然融入膚色的修容陰影粉，附平刷可輕鬆修飾臉部輪廓線條。"
-      },
-      {
-        id: "cm-017",
-        jpName: "ノーズシャドウメーカー",
-        zhName: "雙色立體鼻影修容盤",
-        category: "修容／打亮",
-        price: 748,
-        shades: ["[01]グレージュイエロー"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col01_img_01-1.jpg",
-        url: "https://www.canmake.com/item/detail/nose-shadow-maker/",
-        desc: "灰調自然陰影色搭配提亮打亮色，專為鼻樑立體感設計的雙色修容。"
-      },
-      {
-        id: "cm-018",
-        jpName: "シルキースフレアイズ",
-        zhName: "絲滑舒芙蕾四色眼影盤",
-        category: "眼影",
-        price: 825,
-        shades: ["[07]ネクタリンオレンジ", "[10]スウィートラブレター"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col07_img_00-1.jpg",
-        url: "https://www.canmake.com/item/detail/silky-souffle-eyes/",
-        desc: "如絲綢般滑順細緻的舒芙蕾質地，透亮珠光疊擦不厚重，輕鬆暈染深邃眼妝。"
-      },
-      {
-        id: "cm-019",
-        jpName: "パーフェクトマルチアイズ",
-        zhName: "完美霧面五色眼影盤",
-        category: "眼影",
-        price: 858,
-        shades: ["[03]アンティークテラコッタ", "[05]アーモンドモカ", "[08]スリーズショコラ", "[09]ロゼパンナコッタ"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/C01_20_col03_img_00-1.jpg",
-        url: "https://www.canmake.com/item/detail/perfect-multi-eyes/",
-        desc: "無珠光純霧面五色眼影盤，一盤同時兼顧眼影、眉粉與眼線，打造自然深邃裸妝。"
-      },
-      {
-        id: "cm-020",
-        jpName: "プティパレットアイズ",
-        zhName: "口袋八色迷你眼影盤",
-        category: "眼影",
-        price: 1078,
-        shades: ["[01]プリュムフラワー"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col07_img_00-1.jpg",
-        url: "https://www.canmake.com/item/detail/petit-palette-eyes/",
-        desc: "掌心大小的精緻八色眼影盤並附雙頭眼影棒，外出補妝也能隨心變換多樣眼妝。"
-      },
-      {
-        id: "cm-021",
-        jpName: "プランぷくシェードアイズ",
-        zhName: "淚袋陰影多效眼影盤 (2026新款)",
-        category: "眼影",
-        price: 880,
-        shades: ["[K01]標準色"],
-        image: "https://www.canmake.com/wp-content/uploads/2026/10/Plumpuku-Shade-Eyes-K01_RGB.jpg",
-        url: "https://www.canmake.com/item/detail/plumpuku-shade-eyes/",
-        desc: "2026 年秋季推出新款臥蠶與眼影多效盤，細膩陰影色與提亮色一次完成立體下眼瞼。"
-      },
-      {
-        id: "cm-022",
-        jpName: "アイシャドウベース",
-        zhName: "珠光眼影打底膏",
-        category: "眼影",
-        price: 550,
-        shades: ["[PP]ピンクパール"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/EyeshadowBasePP_RGB.jpg",
-        url: "https://www.canmake.com/item/detail/eyeshadow-base/",
-        desc: "提升眼影顯色度與服貼度，防止眼皮積線脫妝，帶有柔和粉珍珠光澤。"
-      },
-      {
-        id: "cm-023",
-        jpName: "クリーミータッチライナー",
-        zhName: "激細滑順眼線膠筆",
-        category: "眼線",
-        price: 715,
-        shades: ["[01]ディープブラック"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col01_img_00.jpg",
-        url: "https://www.canmake.com/item/detail/creamy-touch-liner/",
-        desc: "1.5mm 極細生巧筆芯，一筆滑順顯色、速乾定型後抗水抗淚抗摩擦。"
-      },
-      {
-        id: "cm-024",
-        jpName: "ミューテッドチュールライナー",
-        zhName: "透紗柔霧眼線液筆 (2026新款)",
-        category: "眼線",
-        price: 1078,
-        shades: ["[01]シアーブラック", "[02]シアーブラウン"],
-        image: "https://www.canmake.com/wp-content/uploads/2026/03/Muted-Tulle-Liner-01_RGB.jpg",
-        url: "https://www.canmake.com/item/detail/muted-tulle-liner/",
-        desc: "2026 年新款透感眼線液筆，保留色彩透明度，畫出既能放大雙眼又柔和不銳利的氛圍感眼線。"
-      },
-      {
-        id: "cm-025",
-        jpName: "ラスティングリキッドライナー",
-        zhName: "持久極細眼線液筆",
-        category: "眼線",
-        price: 990,
-        shades: ["[01]ブラック"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col01_img_00.jpg",
-        url: "https://www.canmake.com/item/detail/lasting-liquid-liner/",
-        desc: "0.1mm 極細彈性筆尖，輕鬆勾勒眼尾與睫毛根部，抗暈染配方全日維持俐落線條。"
-      },
-      {
-        id: "cm-026",
-        jpName: "メタルックマスカラ",
-        zhName: "極細金屬梳束感睫毛膏",
-        category: "睫毛膏",
-        price: 990,
-        shades: ["[01]ブラック", "[03]スウィートブラック", "[04]ビターブラウン"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/C02_180_col01_img_00.jpg",
-        url: "https://www.canmake.com/item/detail/metalook-mascara/",
-        desc: "採用 2.5mm 極細不鏽鋼金屬刷頭，均勻梳出女團感根根分明束感睫毛，疊刷不結塊。"
-      },
-      {
-        id: "cm-027",
-        jpName: "フィットスタイラーアイブロウ",
-        zhName: "三色立體柔霧眉粉盤",
-        category: "眉彩",
-        price: 880,
-        shades: ["[01]ナチュラルブラウン"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/C04_199_col01_img_01.jpg",
-        url: "https://www.canmake.com/item/detail/fit-styler-eyebrow/",
-        desc: "高顯色高服貼的三色漸層眉粉，輕鬆暈染出蓬松自然霧眉。"
-      },
-      {
-        id: "cm-028",
-        jpName: "スタイリングエッジアイブロウ",
-        zhName: "0.8mm極薄刀鋒眉筆",
-        category: "眉彩",
-        price: 770,
-        shades: ["[01]ナチュラルブラウン"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/C04_192_col01_img_00.jpg",
-        url: "https://www.canmake.com/item/detail/styling-edge-eyebrow/",
-        desc: "厚度僅 0.8mm 的極薄板狀筆芯，可根根描繪出逼真毛流感與俐落眉尾。"
-      },
-      {
-        id: "cm-029",
-        jpName: "むちぷるティント",
-        zhName: "豐潤水光持久唇釉膏",
-        category: "唇彩",
-        price: 770,
-        shades: ["[01]バタースコッチ", "[02]モモ", "[03]ワインベリー", "[04]チョコミルク", "[05]フィグピューレ", "[06]ラズベリーケーキ"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col02_img_00.jpg",
-        url: "https://www.canmake.com/item/detail/muchi-puru-tint/",
-        desc: "一抹融化於雙唇的水光染唇膏，帶有清涼豐唇效果與高保濕光澤，修飾唇紋。"
-      },
-      {
-        id: "cm-030",
-        jpName: "むちぷるティント～シアーバーム～",
-        zhName: "豐潤水光潤唇膏～透亮版～ (2026新款)",
-        category: "唇彩",
-        price: 880,
-        shades: ["[S01]アプリコットソルベ"],
-        image: "https://www.canmake.com/wp-content/uploads/2026/06/MPT01_RGB.jpg",
-        url: "https://www.canmake.com/item/detail/muchi-puru-tint-sheer-balm/",
-        desc: "2026 年登場的清透版豐潤唇膏，添加 10 種美容保濕成分，打造自然透亮血色果凍唇。"
-      },
-      {
-        id: "cm-031",
-        jpName: "ラスターヴェールルージュ",
-        zhName: "光澤薄紗持色唇膏",
-        category: "唇彩",
-        price: 1298,
-        shades: ["[01]ライチペシェ"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/D02_203_common_img_01.jpg",
-        url: "https://www.canmake.com/item/detail/luster-veil-rouge/",
-        desc: "在唇部表面形成柔亮光澤薄膜，兼顧飽滿显色度與水潤持妝感。"
-      },
-      {
-        id: "cm-032",
-        jpName: "プランプリップケアスクラブ",
-        zhName: "砂糖去角質潤唇膏",
-        category: "唇彩",
-        price: 594,
-        shades: ["[01]クリア", "[02]クリアピンク"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/D03_118_common_img_01-1.jpg",
-        url: "https://www.canmake.com/item/detail/plump-lip-care-scrub/",
-        desc: "無需沖洗的砂糖磨砂護唇膏，溫和代謝老廢角質並給予長效深層滋潤。"
-      },
-      {
-        id: "cm-033",
-        jpName: "カラフルネイルズ",
-        zhName: "晶燦指甲油",
-        category: "指甲油",
-        price: 396,
-        shades: [
-          "[NNH]ネイルハードナー",
-          "[NTC]トップコート",
-          "[N19]スウィートコーラル",
-          "[N24]トゥインクルドロップ",
-          "[N25]カシスソーダ",
-          "[N29]ミルクシロップ",
-          "[N32]ミスティドリーム",
-          "[N82]クラウドレススカイ",
-          "[N127]りんご飴",
-          "[N128]ラムネソーダ",
-          "[N130]わたあめポップ"
-        ],
-        image: "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colNNH_img_01.jpg",
-        url: "https://www.canmake.com/item/detail/colorful-nails/",
-        desc: "高光澤、快乾且好塗抹的圓弧寬刷頭指甲油，豐富色選隨心情自由搭配。"
-      },
-      {
-        id: "cm-034",
-        jpName: "Make me Happy オードトワレ",
-        zhName: "Make me Happy 滾珠淡香水",
-        category: "香氛",
-        price: 770,
-        shades: ["WHITE", "BLUE", "GREEN", "TAUPE", "CITRUS", "LILAC", "SWEET MOMENT", "momo oolong", "WHITE SAVON", "berry bloom", "Peach Blanc"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_WHITE_img_01.jpg",
-        url: "https://www.canmake.com/item/detail/eau-de-toilette/",
-        desc: "方便隨身攜帶、易於控制用量的滾珠式淡香水，人氣白桃烏龍、白花束等療癒香調。"
-      },
-      {
-        id: "cm-035",
-        jpName: "Make me Happy ドレスクチュールパフューム",
-        zhName: "Make me Happy 禮服訂製淡香精 (2026新款)",
-        category: "香氛",
-        price: 1375,
-        shades: ["[01]標準款"],
-        image: "https://www.canmake.com/wp-content/uploads/2026/07/35505dc4308cf59e832806e902d2d51a.jpg",
-        url: "https://www.canmake.com/item/detail/dress-couture-perfume/",
-        desc: "2026 年登場的禮服造型瓶身淡香精，持香度更佳，外出隨時補香展現優雅氣息。"
-      },
-      {
-        id: "cm-036",
-        jpName: "ラッシュセラム ケア＆リペア",
-        zhName: "睫毛修護滋養美容液",
-        category: "其他商品",
-        price: 825,
-        shades: ["[01]透明美容液"],
-        image: "https://www.canmake.com/wp-content/uploads/2025/08/C03_204_common_img_01.jpg",
-        url: "https://www.canmake.com/item/detail/lash-serum-care-and-repair/",
-        desc: "添加 31 種保濕滋養成分，早晚塗抹於睫毛根部，修護受損睫毛並增添強韌光澤。"
-      }
-    ];
-
-    const STORAGE_KEY = "canmake_beauty_collection_v1";
-
-    let appState = {
-      favorites: [],
-      purchased: {},
-      selectedShades: {},
-      customProducts: []
-    };
-
+    let jsonProducts = [];
+    const STORAGE_KEY = "canmake_beauty_collection_v2";
+    let appState = { favorites: [], purchased: {}, selectedShades: {}, customProducts: [] };
     let currentCategory = "全部商品";
 
     function loadState() {
@@ -1405,9 +388,7 @@
             customProducts: Array.isArray(parsed.customProducts) ? parsed.customProducts : []
           };
         }
-      } catch (e) {
-        console.warn("讀取 localStorage 失敗", e);
-      }
+      } catch (e) { console.warn(e); }
     }
 
     function saveState() {
@@ -1416,42 +397,45 @@
     }
 
     function getAllProducts() {
-      return [...appState.customProducts, ...OFFICIAL_PRODUCTS];
+      return [...appState.customProducts, ...jsonProducts];
     }
 
     function getFallbackImage(name, category) {
       const safeName = (name || "CANMAKE").slice(0, 14);
       const safeCat = (category || "COSMETICS");
-      const svg = `
-        <svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
-          <defs>
-            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#FFE5EE"/>
-              <stop offset="100%" stop-color="#FFD0DF"/>
-            </linearGradient>
-          </defs>
-          <rect width="400" height="400" rx="28" fill="url(#g)"/>
-          <circle cx="200" cy="175" r="88" fill="#FFFFFF" opacity="0.88"/>
-          <text x="200" y="168" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#D95B82">CANMAKE TOKYO</text>
-          <text x="200" y="194" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#8C747C">${safeCat}</text>
-          <text x="200" y="305" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#4A383E">${safeName}</text>
-          <text x="200" y="332" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#8C747C">官方商品參考圖卡</text>
-        </svg>`;
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFE5EE"/><stop offset="100%" stop-color="#FFD0DF"/></linearGradient></defs><rect width="400" height="400" rx="28" fill="url(#g)"/><circle cx="200" cy="175" r="88" fill="#FFFFFF" opacity="0.88"/><text x="200" y="168" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#D95B82">CANMAKE TOKYO</text><text x="200" y="194" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#8C747C">${safeCat}</text><text x="200" y="305" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#4A383E">${safeName}</text></svg>`;
       return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
     }
 
-    function initCategories() {
-      const tabContainer = document.getElementById("category-tabs");
-      tabContainer.innerHTML = CATEGORIES.map(cat => `
-        <button class="cat-chip ${cat === currentCategory ? 'active' : ''}" onclick="selectCategory('${cat}')">
-          ${cat}
-        </button>
-      `).join("");
+    // 依所選色號取得對應圖片
+    function getShadeImage(item, shade) {
+      const fallback = getFallbackImage(item.jpName, item.category);
+      if (item.shadeImages && shade && item.shadeImages[shade]) {
+        return item.shadeImages[shade];
+      }
+      return item.image || fallback;
+    }
 
-      const fieldCat = document.getElementById("field-category");
-      fieldCat.innerHTML = CATEGORIES.filter(c => c !== "全部商品").map(cat => `
-        <option value="${cat}">${cat}</option>
-      `).join("");
+    async function loadProductsFromJson() {
+      try {
+        const res = await fetch("./products.json?t=" + Date.now());
+        if (!res.ok) throw new Error("找不到 products.json");
+        jsonProducts = await res.json();
+      } catch (err) {
+        console.warn("讀取 products.json 失敗：", err);
+        jsonProducts = [];
+      }
+      updateGlobalCounters();
+      renderCatalog();
+    }
+
+    function initCategories() {
+      document.getElementById("category-tabs").innerHTML = CATEGORIES.map(cat =>
+        `<button class="cat-chip ${cat === currentCategory ? 'active' : ''}" onclick="selectCategory('${cat}')">${cat}</button>`
+      ).join("");
+      document.getElementById("field-category").innerHTML = CATEGORIES.filter(c => c !== "全部商品").map(cat =>
+        `<option value="${cat}">${cat}</option>`
+      ).join("");
     }
 
     function selectCategory(cat) {
@@ -1469,35 +453,16 @@
       let list = getAllProducts().filter(item => {
         const matchCat = currentCategory === "全部商品" || item.category === currentCategory;
         const isFav = appState.favorites.includes(item.id);
-        const matchFav =
-          favFilter === "all" ||
-          (favFilter === "fav" && isFav) ||
-          (favFilter === "unfav" && !isFav);
-
-        const searchPool = [
-          item.jpName,
-          item.zhName,
-          item.category,
-          ...(item.shades || [])
-        ].join(" ").toLowerCase();
-
-        const matchKeyword = !keyword || searchPool.includes(keyword);
-        return matchCat && matchFav && matchKeyword;
+        const matchFav = favFilter === "all" || (favFilter === "fav" && isFav) || (favFilter === "unfav" && !isFav);
+        const searchPool = [item.jpName, item.zhName, item.category, ...(item.shades || [])].join(" ").toLowerCase();
+        return matchCat && matchFav && (!keyword || searchPool.includes(keyword));
       });
 
-      if (sortMode === "price-asc") {
-        list.sort((a, b) => a.price - b.price);
-      } else if (sortMode === "price-desc") {
-        list.sort((a, b) => b.price - a.price);
-      }
+      if (sortMode === "price-asc") list.sort((a, b) => a.price - b.price);
+      if (sortMode === "price-desc") list.sort((a, b) => b.price - a.price);
 
       if (list.length === 0) {
-        grid.innerHTML = `
-          <div class="empty-state" style="grid-column:1/-1;">
-            <p style="font-size:16px; margin-bottom:8px;">找不到符合條件的商品 🎀</p>
-            <p style="font-size:13px;">試試切換其他分類、清除搜尋關鍵字，或點右上角「＋ 新增商品」自行建立！</p>
-          </div>
-        `;
+        grid.innerHTML = `<div class="empty-state" style="grid-column:1/-1;"><p>找不到符合條件的商品 🎀</p></div>`;
         return;
       }
 
@@ -1505,13 +470,11 @@
         const isFav = appState.favorites.includes(item.id);
         const chosenShade = appState.selectedShades[item.id] || (item.shades && item.shades[0]) || "";
         const fallback = getFallbackImage(item.jpName, item.category);
-        const imgSrc = item.image || fallback;
+        const imgSrc = getShadeImage(item, chosenShade);
 
         return `
           <article class="product-card">
-            <button class="fav-btn ${isFav ? 'is-fav' : ''}" title="${isFav ? '取消收藏' : '加入收藏'}" onclick="toggleFavorite('${item.id}', event)">
-              ${isFav ? '♥' : '♡'}
-            </button>
+            <button class="fav-btn ${isFav ? 'is-fav' : ''}" onclick="toggleFavorite('${item.id}', event)">${isFav ? '♥' : '♡'}</button>
             <div class="card-img-wrap" onclick="openDetailModal('${item.id}')">
               <span class="cat-badge">${item.category}</span>
               ${item.isCustom ? '<span class="custom-badge">自訂商品</span>' : ''}
@@ -1519,9 +482,9 @@
             </div>
             <div class="card-body" onclick="openDetailModal('${item.id}')">
               <div class="jp-name">${item.jpName}</div>
-              <div class="zh-name">${item.zhName || 'CANMAKE 日本彩妝單品'}</div>
+              <div class="zh-name">${item.zhName || ''}</div>
               <div class="card-footer">
-                <div class="price-tag">¥${item.price.toLocaleString()} <span class="price-tax">税込</span></div>
+                <div class="price-tag">¥${Number(item.price).toLocaleString()} <span class="price-tax">税込</span></div>
                 ${chosenShade ? `<span class="shade-pill-mini" title="${chosenShade}">${chosenShade}</span>` : ''}
               </div>
             </div>
@@ -1544,9 +507,7 @@
       }
       saveState();
       renderCatalog();
-      if (!document.getElementById("view-wishlist").classList.contains("hidden")) {
-        renderWishlist();
-      }
+      if (!document.getElementById("view-wishlist").classList.contains("hidden")) renderWishlist();
     }
 
     function openDetailModal(id) {
@@ -1557,12 +518,10 @@
       const shades = item.shades && item.shades.length > 0 ? item.shades : ["標準款"];
       const currentShade = appState.selectedShades[item.id] || shades[0];
       const fallback = getFallbackImage(item.jpName, item.category);
-      const imgSrc = item.image || fallback;
+      const imgSrc = getShadeImage(item, currentShade);
 
       const shadeButtonsHtml = shades.map(sh => `
-        <button type="button"
-          class="shade-btn ${sh === currentShade ? 'selected' : ''}"
-          onclick="selectProductShade('${item.id}', '${sh.replace(/'/g, "\\'")}')">
+        <button type="button" class="shade-btn ${sh === currentShade ? 'selected' : ''}" onclick="selectProductShade('${item.id}', '${sh.replace(/'/g, "\\'")}')">
           ${sh}
         </button>
       `).join("");
@@ -1575,20 +534,17 @@
       document.getElementById("detail-modal-body").innerHTML = `
         <div class="detail-grid">
           <div class="detail-img-box">
-            <img src="${imgSrc}" alt="${item.jpName}" onerror="this.onerror=null;this.src='${fallback}';" />
+            <img id="detail-main-img" src="${imgSrc}" alt="${item.jpName}" onerror="this.onerror=null;this.src='${fallback}';" />
           </div>
           <div>
             <span class="cat-badge" style="position:static; display:inline-block;">${item.category}</span>
             ${item.isCustom ? '<span class="custom-badge" style="position:static; display:inline-block; margin-left:6px;">自訂商品</span>' : ''}
             <h2 class="detail-title-jp">${item.jpName}</h2>
             <p class="detail-title-zh">${item.zhName || ''}</p>
-            <div class="detail-price">¥${item.price.toLocaleString()} <span class="price-tax">(日本官方含稅參考價)</span></div>
-
+            <div class="detail-price">¥${Number(item.price).toLocaleString()} <span class="price-tax">(日本官方含稅參考價)</span></div>
             <div class="shade-selector-title">選擇色號／款式（目前選擇：${currentShade}）</div>
             <div class="shade-list">${shadeButtonsHtml}</div>
-
             <div class="detail-desc">${item.desc || '暫無詳細介紹。'}</div>
-
             <div class="detail-actions">
               <button type="button" class="btn-primary" onclick="toggleFavorite('${item.id}'); openDetailModal('${item.id}');">
                 ${isFav ? '💗 已在我的收藏（點擊移除）' : '♡ 加入我的收藏'}
@@ -1599,7 +555,6 @@
           </div>
         </div>
       `;
-
       document.getElementById("detail-modal").classList.add("open");
     }
 
@@ -1612,21 +567,12 @@
 
     function renderWishlist() {
       const all = getAllProducts();
-      const favItems = appState.favorites
-        .map(id => all.find(p => p.id === id))
-        .filter(Boolean);
+      const favItems = appState.favorites.map(id => all.find(p => p.id === id)).filter(Boolean);
 
-      let unpurchasedCount = 0;
-      let unpurchasedSum = 0;
-      let purchasedSum = 0;
-
+      let unpurchasedCount = 0, unpurchasedSum = 0, purchasedSum = 0;
       favItems.forEach(item => {
-        if (appState.purchased[item.id]) {
-          purchasedSum += Number(item.price) || 0;
-        } else {
-          unpurchasedCount += 1;
-          unpurchasedSum += Number(item.price) || 0;
-        }
+        if (appState.purchased[item.id]) purchasedSum += Number(item.price) || 0;
+        else { unpurchasedCount += 1; unpurchasedSum += Number(item.price) || 0; }
       });
 
       document.getElementById("wish-total-count").textContent = `${favItems.length} 件`;
@@ -1636,28 +582,18 @@
 
       const statusFilter = document.getElementById("wish-purchase-filter").value;
       const sortMode = document.getElementById("wish-sort-select").value;
-
       let filtered = favItems.filter(item => {
         const isDone = !!appState.purchased[item.id];
         if (statusFilter === "purchased") return isDone;
         if (statusFilter === "unpurchased") return !isDone;
         return true;
       });
-
-      if (sortMode === "price-asc") {
-        filtered.sort((a, b) => a.price - b.price);
-      } else if (sortMode === "price-desc") {
-        filtered.sort((a, b) => b.price - a.price);
-      }
+      if (sortMode === "price-asc") filtered.sort((a, b) => a.price - b.price);
+      if (sortMode === "price-desc") filtered.sort((a, b) => b.price - a.price);
 
       const container = document.getElementById("wishlist-container");
       if (filtered.length === 0) {
-        container.innerHTML = `
-          <div class="empty-state">
-            <p style="font-size:16px; margin-bottom:8px;">目前沒有符合條件的收藏商品 💗</p>
-            <p style="font-size:13px;">快回到「商品圖鑑」點擊商品右上角的愛心，把心儀的 CANMAKE 彩妝加入清單吧！</p>
-          </div>
-        `;
+        container.innerHTML = `<div class="empty-state"><p>目前沒有符合條件的收藏商品 💗</p></div>`;
         return;
       }
 
@@ -1666,15 +602,12 @@
         const shades = item.shades && item.shades.length > 0 ? item.shades : ["標準款"];
         const selectedShade = appState.selectedShades[item.id] || shades[0];
         const fallback = getFallbackImage(item.jpName, item.category);
-        const imgSrc = item.image || fallback;
+        const imgSrc = getShadeImage(item, selectedShade);
 
-        const shadeOptions = shades.map(sh => `
-          <option value="${sh}" ${sh === selectedShade ? 'selected' : ''}>${sh}</option>
-        `).join("");
-
+        const shadeOptions = shades.map(sh => `<option value="${sh}" ${sh === selectedShade ? 'selected' : ''}>${sh}</option>`).join("");
         return `
           <div class="wish-item ${isDone ? 'purchased' : ''}">
-            <input type="checkbox" class="check-purchased" title="標記已購入" ${isDone ? 'checked' : ''} onchange="togglePurchased('${item.id}')" />
+            <input type="checkbox" class="check-purchased" ${isDone ? 'checked' : ''} onchange="togglePurchased('${item.id}')" />
             <img src="${imgSrc}" alt="${item.jpName}" class="wish-thumb" onclick="openDetailModal('${item.id}')" onerror="this.onerror=null;this.src='${fallback}';" />
             <div class="wish-info">
               <h4 style="cursor:pointer;" onclick="openDetailModal('${item.id}')">${item.jpName}</h4>
@@ -1682,17 +615,13 @@
               <div class="wish-meta">
                 <span class="cat-badge" style="position:static;">${item.category}</span>
                 <label style="font-size:12px; color:var(--text-muted);">色號：
-                  <select class="wish-shade-select" onchange="changeWishlistShade('${item.id}', this.value)">
-                    ${shadeOptions}
-                  </select>
+                  <select class="wish-shade-select" onchange="changeWishlistShade('${item.id}', this.value)">${shadeOptions}</select>
                 </label>
-                <span style="font-size:12px; color:${isDone ? '#4E9A67' : '#D95B82'}; font-weight:600;">
-                  ${isDone ? '✓ 已購入' : '● 尚未購入'}
-                </span>
+                <span style="font-size:12px; color:${isDone ? '#4E9A67' : '#D95B82'}; font-weight:600;">${isDone ? '✓ 已購入' : '● 尚未購入'}</span>
               </div>
             </div>
             <div class="wish-actions">
-              <div class="price-tag">¥${item.price.toLocaleString()}</div>
+              <div class="price-tag">¥${Number(item.price).toLocaleString()}</div>
               <button class="btn-remove" onclick="toggleFavorite('${item.id}')">移除</button>
             </div>
           </div>
@@ -1710,6 +639,7 @@
       appState.selectedShades[id] = shade;
       saveState();
       renderCatalog();
+      renderWishlist();
     }
 
     function openFormModal() {
@@ -1744,46 +674,20 @@
       const category = document.getElementById("field-category").value;
       const price = Number(document.getElementById("field-price").value) || 0;
       const shadesRaw = document.getElementById("field-shades").value.trim();
-      const shades = shadesRaw
-        ? shadesRaw.split(/[,，]/).map(s => s.trim()).filter(Boolean)
-        : ["標準款"];
+      const shades = shadesRaw ? shadesRaw.split(/[,，]/).map(s => s.trim()).filter(Boolean) : ["標準款"];
       const image = document.getElementById("field-image").value.trim();
       const url = document.getElementById("field-url").value.trim();
       const desc = document.getElementById("field-desc").value.trim();
 
       if (editId) {
         const idx = appState.customProducts.findIndex(p => p.id === editId);
-        if (idx > -1) {
-          appState.customProducts[idx] = {
-            ...appState.customProducts[idx],
-            jpName: name,
-            zhName,
-            category,
-            price,
-            shades,
-            image,
-            url,
-            desc
-          };
-        }
+        if (idx > -1) appState.customProducts[idx] = { ...appState.customProducts[idx], jpName: name, zhName, category, price, shades, image, url, desc };
       } else {
         const newId = "custom-" + Date.now();
-        appState.customProducts.unshift({
-          id: newId,
-          jpName: name,
-          zhName,
-          category,
-          price,
-          shades,
-          image,
-          url,
-          desc,
-          isCustom: true
-        });
+        appState.customProducts.unshift({ id: newId, jpName: name, zhName, category, price, shades, image, url, desc, isCustom: true });
         appState.favorites.push(newId);
         appState.selectedShades[newId] = shades[0];
       }
-
       saveState();
       closeModal("form-modal");
       renderCatalog();
@@ -1803,55 +707,32 @@
     }
 
     function switchView(view) {
-      const catView = document.getElementById("view-catalog");
-      const wishView = document.getElementById("view-wishlist");
-      const tabCat = document.getElementById("tab-catalog");
-      const tabWish = document.getElementById("tab-wishlist");
-
-      if (view === "wishlist") {
-        catView.classList.add("hidden");
-        wishView.classList.remove("hidden");
-        tabCat.classList.remove("active");
-        tabWish.classList.add("active");
-        renderWishlist();
-      } else {
-        wishView.classList.add("hidden");
-        catView.classList.remove("hidden");
-        tabWish.classList.remove("active");
-        tabCat.classList.add("active");
-        renderCatalog();
-      }
+      const isWish = view === "wishlist";
+      document.getElementById("view-catalog").classList.toggle("hidden", isWish);
+      document.getElementById("view-wishlist").classList.toggle("hidden", !isWish);
+      document.getElementById("tab-catalog").classList.toggle("active", !isWish);
+      document.getElementById("tab-wishlist").classList.toggle("active", isWish);
+      if (isWish) renderWishlist(); else renderCatalog();
     }
 
-    function closeModal(modalId) {
-      document.getElementById(modalId).classList.remove("open");
-    }
-
-    function closeModalOnBackdrop(event, modalId) {
-      if (event.target.id === modalId) {
-        closeModal(modalId);
-      }
-    }
+    function closeModal(modalId) { document.getElementById(modalId).classList.remove("open"); }
+    function closeModalOnBackdrop(event, modalId) { if (event.target.id === modalId) closeModal(modalId); }
 
     function updateGlobalCounters() {
       const all = getAllProducts();
       document.getElementById("stat-total-products").textContent = `${all.length} 款`;
       document.getElementById("header-fav-count").textContent = appState.favorites.length;
-
       let unpurchasedSum = 0;
       appState.favorites.forEach(id => {
         const item = all.find(p => p.id === id);
-        if (item && !appState.purchased[id]) {
-          unpurchasedSum += Number(item.price) || 0;
-        }
+        if (item && !appState.purchased[id]) unpurchasedSum += Number(item.price) || 0;
       });
       document.getElementById("stat-unpurchased-jpy").textContent = `¥${unpurchasedSum.toLocaleString()}`;
     }
 
     loadState();
     initCategories();
-    updateGlobalCounters();
-    renderCatalog();
+    loadProductsFromJson();
   </script>
 </body>
 </html>
