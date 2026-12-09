@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff4f5">
+<title>CANMAKE TOKYO｜我的日本彩妝清單</title>
+<style>
+:root{--pink:#e99aaa;--pink-dark:#bd7184;--rose:#f8dfe4;--cream:#fff9f6;--ink:#59484b;--muted:#927f82;--line:#f0dfe1;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#fff4f5 0,#fffaf8 340px,#fff 100%);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer}
+.wrap{max-width:1120px;margin:auto;padding:24px 20px 60px}
+.hero{position:relative;overflow:hidden;border:1px solid #f3dfe2;border-radius:28px;background:linear-gradient(120deg,#fff 0%,#fff0f2 55%,#fce5e9 100%);padding:34px 36px;box-shadow:0 12px 34px #d99ba51a}
+.hero:after{content:"♡";position:absolute;right:5%;top:-35px;font-family:Georgia;font-size:190px;color:#e8aab61c;transform:rotate(12deg);pointer-events:none}
+.eyebrow{font-size:11px;letter-spacing:3px;color:var(--pink-dark);font-weight:700}.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,5vw,48px);letter-spacing:2px;margin:10px 0 4px;color:#9e5d6d}.hero p{margin:0;color:#987d82;font-size:14px}.hero-note{margin-top:20px;display:inline-flex;gap:8px;align-items:center;background:#ffffffb8;border:1px solid #f2dce1;border-radius:999px;padding:8px 13px;font-size:12px;color:#986b76}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 22px}.stat{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:0 5px 18px #b57c8610}.stat small{display:block;color:var(--muted);font-size:12px}.stat strong{display:block;font-size:25px;color:#ad6b7b;margin-top:4px;font-weight:650}.stat strong span{font-size:13px;font-weight:500}
+.toolbar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:20px 0 14px}.toolbar h2{font-size:19px;margin:0;color:#76565d}.filters{display:flex;gap:8px;flex-wrap:wrap}.filters input,.filters select{border:1px solid var(--line);background:#fff;border-radius:12px;padding:10px 12px;color:var(--ink);outline:none}.filters input{min-width:190px}
+.btn{border:0;border-radius:12px;padding:11px 16px;background:var(--pink);color:#fff;font-weight:650;box-shadow:0 5px 12px #e99aaa35}.btn:hover{background:var(--pink-dark)}.btn.secondary{background:#fff;color:#a56877;border:1px solid var(--line);box-shadow:none}.btn.danger{background:#fff1f2;color:#b36a79;border:1px solid #f3d8dd;box-shadow:none}.btn.small{font-size:12px;padding:7px 10px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 7px 22px #b57c8610;display:flex;flex-direction:column;min-width:0}.photo{height:190px;background:linear-gradient(135deg,#fff2f4,#f9e8e9);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.photo img{width:100%;height:100%;object-fit:contain;padding:12px}.photo .placeholder{font-family:Georgia;font-size:24px;color:#c98c99;letter-spacing:2px}.status{position:absolute;top:12px;left:12px;background:#fffdfbde;border:1px solid #f2dfe2;border-radius:999px;padding:5px 9px;font-size:11px;color:#a76b79}.card-body{padding:15px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}.category{font-size:11px;color:#bd7c8b;letter-spacing:1px}.product-name{font-size:17px;font-weight:700;margin:0;color:#634d52;line-height:1.35;overflow-wrap:anywhere}.subname{font-size:12px;color:#9a8589;margin-top:-4px}.meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:#fff8f8;border-radius:12px;padding:10px}.meta span{display:block;font-size:10px;color:#a58c91;margin-bottom:3px}.meta b{font-size:13px;color:#765b62;font-weight:600;overflow-wrap:anywhere}.memo{font-size:12px;color:#8e7b80;line-height:1.5;min-height:18px;white-space:pre-wrap;overflow-wrap:anywhere}.card-actions{display:flex;gap:7px;align-items:center;margin-top:auto;padding-top:4px}.checkline{display:flex;align-items:center;gap:7px;margin-right:auto;font-size:12px;color:#8a6d74;cursor:pointer}.checkline input{accent-color:var(--pink);width:16px;height:16px}.bought{opacity:.72}.bought .product-name{text-decoration:line-through;color:#9c8e91}
+.empty{grid-column:1/-1;text-align:center;padding:54px 20px;background:#fff;border:1px dashed #e9cbd1;border-radius:20px;color:#9c8188}.empty .heart{font-size:32px;color:#d995a3}.empty strong{display:block;margin:8px 0;color:#805e67}
+.overlay{position:fixed;inset:0;background:#4a30384f;display:none;align-items:center;justify-content:center;padding:16px;z-index:10}.overlay.open{display:flex}.modal{width:min(560px,100%);max-height:92vh;overflow:auto;background:#fffaf9;border:1px solid #f1dce0;border-radius:22px;padding:22px;box-shadow:0 20px 60px #59333d33}.modal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.modal h3{margin:0;color:#8f5c6a}.x{border:0;background:#f9e9ec;color:#9b6875;border-radius:50%;width:32px;height:32px;font-size:20px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:#8d7077}.field input,.field select,.field textarea{width:100%;border:1px solid #ecd9dd;background:#fff;border-radius:11px;padding:10px 11px;color:var(--ink);outline:none}.field textarea{min-height:70px;resize:vertical}.hint{font-size:11px;color:#a58e93;line-height:1.5}.modal-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:18px}
+.footer{text-align:center;color:#b09a9f;font-size:11px;margin-top:30px;line-height:1.7}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.photo{height:170px}}
+@media(max-width:560px){.wrap{padding:14px 13px 42px}.hero{padding:25px 21px;border-radius:22px}.hero:after{font-size:130px;right:-5px;top:-15px}.stats{gap:8px}.stat{padding:12px 11px;border-radius:14px}.stat strong{font-size:20px}.stat small{font-size:10px}.toolbar{align-items:flex-start}.toolbar h2{width:100%}.filters{width:100%}.filters input{flex:1;min-width:0;width:100%}.filters select{flex:1;min-width:0}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.photo{height:135px}.card-body{padding:11px;gap:7px}.product-name{font-size:14px}.meta{padding:8px;gap:6px}.meta b{font-size:11px}.card-actions{flex-wrap:wrap}.checkline{font-size:11px}.btn.small{padding:6px 8px;font-size:11px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="eyebrow">MY JAPAN BEAUTY WISHLIST</div>
+    <h1>CANMAKE TOKYO ♡</h1>
+    <p>把想帶回家的日本彩妝，好好收藏起來。</p>
+    <div class="hero-note">✿ 只收錄 CANMAKE · 我的日本購物筆記</div>
+  </header>
+
+  <section class="stats" aria-label="購物統計">
+    <div class="stat"><small>收藏商品</small><strong id="count">0 <span>件</span></strong></div>
+    <div class="stat"><small>尚未購入預算</small><strong id="budget">¥0</strong></div>
+    <div class="stat"><small>已購入</small><strong id="bought">0 <span>件</span></strong></div>
+  </section>
+
+  <div class="toolbar">
+    <h2>我的 CANMAKE 清單 <span style="color:#c18b96">✧</span></h2>
+    <button class="btn" id="addBtn">＋ 新增商品</button>
+  </div>
+  <div class="toolbar" style="margin-top:0">
+    <div class="filters" style="width:100%">
+      <input id="search" type="search" placeholder="搜尋商品名稱或色號…" aria-label="搜尋商品">
+      <select id="categoryFilter" aria-label="依分類篩選">
+        <option value="">全部分類</option>
+        <option>眼影</option><option>腮紅</option><option>唇彩</option><option>底妝</option><option>眉彩</option><option>修容／打亮</option><option>睫毛／眼線</option><option>指彩</option><option>其他</option>
+      </select>
+      <select id="statusFilter" aria-label="依購買狀態篩選">
+        <option value="">全部狀態</option><option value="todo">還沒買</option><option value="bought">已購入</option>
+      </select>
+    </div>
+  </div>
+  <main class="grid" id="productGrid"></main>
+  <div class="footer">CANMAKE TOKYO · MY BEAUTY NOTES<br>資料只儲存在目前瀏覽器的這台裝置中，記得定期匯出備份 ♡</div>
+</div>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <form class="modal" id="productForm">
+    <div class="modal-head"><h3 id="modalTitle">新增 CANMAKE 商品</h3><button type="button" class="x" id="closeBtn" aria-label="關閉">×</button></div>
+    <input type="hidden" id="productId">
+    <div class="formgrid">
+      <div class="field full"><label for="name">商品名稱 *</label><input id="name" required maxlength="80" placeholder="例如：Cream Cheek"></div>
+      <div class="field"><label for="category">商品分類</label><select id="category"><option>眼影</option><option>腮紅</option><option>唇彩</option><option>底妝</option><option>眉彩</option><option>修容／打亮</option><option>睫毛／眼線</option><option>指彩</option><option>其他</option></select></div>
+      <div class="field"><label for="shade">色號／顏色</label><input id="shade" maxlength="50" placeholder="例如：P02 / 柔粉色"></div>
+      <div class="field"><label for="price">日本價格（日圓 ¥）</label><input id="price" type="number" min="0" step="1" placeholder="例如：638"></div>
+      <div class="field"><label for="store">想去哪裡買</label><input id="store" maxlength="60" placeholder="例如：@cosme、松本清"></div>
+      <div class="field full"><label for="image">商品圖片網址（選填）</label><input id="image" type="url" placeholder="貼上商品圖片網址 https://…"><div class="hint">可以貼官方商品頁圖片網址；若不填，會顯示 CANMAKE 風格預設圖卡。</div></div>
+      <div class="field full"><label for="memo">備註（選填）</label><textarea id="memo" maxlength="300" placeholder="例如：想找日常通勤色、先去店裡試色…"></textarea></div>
+    </div>
+    <div class="modal-actions"><button type="button" class="btn secondary" id="cancelBtn">取消</button><button class="btn" type="submit">儲存商品 ♡</button></div>
+  </form>
+</div>
+<script>
+(() => {
+  const KEY = 'canmake-wishlist-v1';
+  let products = [];
+  try { products = JSON.parse(localStorage.getItem(KEY) || '[]'); if (!Array.isArray(products)) products=[]; } catch(e) { products=[]; }
+  const $ = id => document.getElementById(id);
+  const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const yen = n => '¥' + Number(n || 0).toLocaleString('ja-JP');
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(products)); } catch(e) { alert('瀏覽器儲存空間不足，請先匯出備份。'); } };
+  function updateStats(){
+    $('count').innerHTML = `${products.length} <span>件</span>`;
+    $('bought').innerHTML = `${products.filter(p=>p.bought).length} <span>件</span>`;
+    $('budget').textContent = yen(products.filter(p=>!p.bought).reduce((s,p)=>s+Number(p.price||0),0));
+  }
+  function card(p){
+    const safeImage = p.image && /^https?:\/\//i.test(p.image);
+    return `<article class="card ${p.bought?'bought':''}">
+      <div class="photo">${safeImage ? `<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" onerror="this.remove()">` : `<div class="placeholder">CANMAKE ♡</div>`}
+        <span class="status">${p.bought?'已購入 ✓':'WISHLIST ♡'}</span></div>
+      <div class="card-body">
+        <div class="category">${esc(p.category||'其他')}</div>
+        <h3 class="product-name">${esc(p.name)}</h3>
+        <div class="subname">${p.shade ? '色號・'+esc(p.shade) : '尚未設定色號'}</div>
+        <div class="meta">
+          <div><span>日本價格</span><b>${p.price ? yen(p.price) : '待查'}</b></div>
+          <div><span>購買地點</span><b>${esc(p.store||'尚未設定')}</b></div>
+        </div>
+        ${p.memo?`<div class="memo">${esc(p.memo)}</div>`:'<div class="memo"></div>'}
+        <div class="card-actions">
+          <label class="checkline"><input type="checkbox" data-action="toggle" data-id="${esc(p.id)}" ${p.bought?'checked':''}> 已購入</label>
+          <button class="btn secondary small" data-action="edit" data-id="${esc(p.id)}">編輯</button>
+          <button class="btn danger small" data-action="delete" data-id="${esc(p.id)}">刪除</button>
+        </div>
+      </div>
+    </article>`;
+  }
+  function render(){
+    const q=$('search').value.trim().toLowerCase(), cat=$('categoryFilter').value, status=$('statusFilter').value;
+    const filtered=products.filter(p=>(!q || [p.name,p.shade,p.memo,p.store].join(' ').toLowerCase().includes(q)) && (!cat||p.category===cat) && (!status||(status==='bought'?p.bought:!p.bought)));
+    $('productGrid').innerHTML=filtered.length?filtered.map(card).join(''):`<div class="empty"><div class="heart">♡</div><strong>${products.length?'沒有符合條件的商品':'你的 CANMAKE 清單還是空的'}</strong>${products.length?'試試其他搜尋關鍵字或篩選條件。':'把第一個心動商品加入清單，開始規劃日本彩妝採購吧！'}</div>`;
+    updateStats();
+  }
+  function openModal(p){
+    $('productForm').reset(); $('productId').value=p?.id||'';
+    $('modalTitle').textContent=p?'編輯商品':'新增 CANMAKE 商品';
+    $('name').value=p?.name||''; $('category').value=p?.category||'眼影'; $('shade').value=p?.shade||'';
+    $('price').value=p?.price??''; $('store').value=p?.store||''; $('image').value=p?.image||''; $('memo').value=p?.memo||'';
+    $('overlay').classList.add('open'); $('name').focus();
+  }
+  function closeModal(){ $('overlay').classList.remove('open'); }
+  $('addBtn').addEventListener('click',()=>openModal());
+  $('closeBtn').addEventListener('click',closeModal); $('cancelBtn').addEventListener('click',closeModal);
+  $('overlay').addEventListener('click',e=>{if(e.target===$('overlay'))closeModal();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
+  $('productForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const id=$('productId').value || (crypto.randomUUID?crypto.randomUUID():String(Date.now()));
+    const old=products.find(p=>p.id===id);
+    const price=$('price').value===''?0:Number($('price').value);
+    if(price<0 || !Number.isFinite(price)){alert('請輸入有效的日圓價格。');return;}
+    const p={id,name:$('name').value.trim(),category:$('category').value,shade:$('shade').value.trim(),price,store:$('store').value.trim(),image:$('image').value.trim(),memo:$('memo').value.trim(),bought:old?.bought||false};
+    if(old) products=products.map(x=>x.id===id?p:x); else products.unshift(p);
+    save();closeModal();render();
+  });
+  $('productGrid').addEventListener('change',e=>{
+    if(e.target.matches('[data-action="toggle"]')){const p=products.find(x=>x.id===e.target.dataset.id);if(p){p.bought=e.target.checked;save();render();}}
+  });
+  $('productGrid').addEventListener('click',e=>{
+    const b=e.target.closest('button[data-action]');if(!b)return;
+    const p=products.find(x=>x.id===b.dataset.id);if(!p)return;
+    if(b.dataset.action==='edit')openModal(p);
+    if(b.dataset.action==='delete' && confirm(`確定要刪除「${p.name}」嗎？`)){products=products.filter(x=>x.id!==p.id);save();render();}
+  });
+  ['search','categoryFilter','statusFilter'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',render));
+  render();
+})();
+</script>
+</body>
+</html>
