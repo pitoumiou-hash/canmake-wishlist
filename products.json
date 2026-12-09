@@ -1,0 +1,760 @@
+[
+  {
+    "id": "cm-001",
+    "jpName": "フィットグロウクッション",
+    "zhName": "水潤光澤氣墊粉餅 (SPF50+ PA+++)",
+    "category": "底妝",
+    "price": 1650,
+    "shades": ["[02]ナチュラル", "[03]ピンクナチュラル", "[04]ニュートラルベージュ"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A02_190_common_img_01.jpg",
+    "shadeImages": {
+      "[02]ナチュラル": "https://www.canmake.com/wp-content/uploads/2025/08/A02_190_common_img_01.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/fit-glow-cushion/",
+    "desc": "打造水潤透明光澤肌的氣墊粉餅，高防曬係數 SPF50+・PA+++，緊密服貼不易暗沉（補充蕊官方售價 ¥1,430）。"
+  },
+  {
+    "id": "cm-002",
+    "jpName": "モイストプリズムプライマー",
+    "zhName": "水光稜鏡保濕妝前乳",
+    "category": "底妝",
+    "price": 990,
+    "shades": ["[01]ライトベージュ"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A06_186_col01_img_01.jpg",
+    "shadeImages": {
+      "[01]ライトベージュ": "https://www.canmake.com/wp-content/uploads/2025/08/A06_186_col01_img_01.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/moist-prism-primer/",
+    "desc": "添加美容液保濕成分與細緻珠光，自然提亮膚色並修飾毛孔，打造立體光澤底妝。"
+  },
+  {
+    "id": "cm-003",
+    "jpName": "マーメイドスキンジェルUV",
+    "zhName": "美人魚水潤防曬凝露 (妝前乳)",
+    "category": "底妝",
+    "price": 770,
+    "shades": ["[01]透明"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A06_67_col01_img_00-2.jpg",
+    "shadeImages": {
+      "[01]透明": "https://www.canmake.com/wp-content/uploads/2025/08/A06_67_col01_img_00-2.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv/",
+    "desc": "水感化開的防曬保濕凝露，兼具高防曬係數與化粧下地機能，洗面乳即可卸除。"
+  },
+  {
+    "id": "cm-004",
+    "jpName": "マーメイドスキンジェルUV(オイルブロック)",
+    "zhName": "美人魚水潤防曬凝露 (控油版)",
+    "category": "底妝",
+    "price": 770,
+    "shades": ["[01]クリアホワイト"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A06_67_col01_img_00-2.jpg",
+    "shadeImages": {
+      "[01]クリアホワイト": "https://www.canmake.com/wp-content/uploads/2025/08/A06_67_col01_img_00-2.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv-oil-block/",
+    "desc": "添加控油吸脂成分的清爽防曬妝前凝露，減少油光與黏膩感，單用可用洗面乳卸除。"
+  },
+  {
+    "id": "cm-005",
+    "jpName": "ポアレスエアリーベース",
+    "zhName": "毛孔隱形輕透妝前慕斯",
+    "category": "底妝",
+    "price": 770,
+    "shades": ["[01]ピュアホワイト"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A06_108_common_img_01.jpg",
+    "shadeImages": {
+      "[01]ピュアホワイト": "https://www.canmake.com/wp-content/uploads/2025/08/A06_108_common_img_01.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/poreless-airy-base/",
+    "desc": "舒芙蕾般輕盈質地，撫平毛孔與肌膚凹凸，帶來柔焦霧面與提亮效果。"
+  },
+  {
+    "id": "cm-006",
+    "jpName": "カラーミキシングコンシーラー",
+    "zhName": "全方位三色調色遮瑕盤",
+    "category": "遮瑕",
+    "price": 825,
+    "shades": ["[01]ライトベージュ"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col01_img_01.jpg",
+    "shadeImages": {
+      "[01]ライトベージュ": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col01_img_01.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/color-mixing-concealer/",
+    "desc": "集結亮色、自然色與深色三格遮瑕膏，附調色格與雙頭刷具，可自由調出最適合黑眼圈與痘印的色調。"
+  },
+  {
+    "id": "cm-007",
+    "jpName": "カラースティックコンシーラー",
+    "zhName": "棒狀遮瑕膏",
+    "category": "遮瑕",
+    "price": 715,
+    "shades": ["[01]ナチュラルベージュ"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_113_col01_img_00.jpg",
+    "shadeImages": {
+      "[01]ナチュラルベージュ": "https://www.canmake.com/wp-content/uploads/2025/08/A01_113_col01_img_00.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/color-stick-concealer/",
+    "desc": "滑順好推開的棒狀遮瑕膏，針對痘印、斑點等局部瑕疵進行高服貼遮瑕。"
+  },
+  {
+    "id": "cm-008",
+    "jpName": "アイバッグコンシーラー",
+    "zhName": "淚袋專用細芯遮瑕筆",
+    "category": "遮瑕",
+    "price": 715,
+    "shades": ["[01]イエローベージュ", "[02]ピンクベージュ", "[04]フォギーローズ"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col01_img_00.jpg",
+    "shadeImages": {
+      "[01]イエローベージュ": "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col01_img_00.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/eye-bags-concealer/",
+    "desc": "3mm 極細筆芯設計，精準描繪自然澎潤的原生感臥蠶，抗水抗汗抗皮脂。"
+  },
+  {
+    "id": "cm-009",
+    "jpName": "エアリーカバーフィットコンシーラー",
+    "zhName": "輕盈高遮瑕服貼遮瑕液",
+    "category": "遮瑕",
+    "price": 880,
+    "shades": ["[01]ライトベージュ"],
+    "image": "https://www.canmake.com/wp-content/uploads/2026/04/Airy-Cover-Fit-Concealer-01__RGB.jpg",
+    "shadeImages": {
+      "[01]ライトベージュ": "https://www.canmake.com/wp-content/uploads/2026/04/Airy-Cover-Fit-Concealer-01__RGB.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/airy-cover-fit-concealer/",
+    "desc": "兼具輕薄不厚重與高遮瑕服貼度的液態遮瑕，長時間維持自然無瑕妝效。"
+  },
+  {
+    "id": "cm-010",
+    "jpName": "マシュマロフィニッシュパウダー",
+    "zhName": "棉花糖蜜粉餅",
+    "category": "蜜粉",
+    "price": 1034,
+    "shades": ["[MO]マットオークル"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMO_img_01.jpg",
+    "shadeImages": {
+      "[MO]マットオークル": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMO_img_01.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+    "desc": "CANMAKE 經典熱銷蜜粉餅，如棉花糖般柔霧細緻，修飾毛孔與油光（補充蕊官方售價 ¥770）。"
+  },
+  {
+    "id": "cm-011",
+    "jpName": "マシュマロフィニッシュパウダー mini",
+    "zhName": "棉花糖蜜粉餅 迷你版",
+    "category": "蜜粉",
+    "price": 880,
+    "shades": ["[MO]マットオークル"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMO_img_01.jpg",
+    "shadeImages": {
+      "[MO]マットオークル": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMO_img_01.jpg"
+    },
+    "url": "https://www.canmake.com/item/category/cat01_03/",
+    "desc": "小巧好攜帶的迷你尺寸棉花糖蜜粉餅，方便放進小包或外出補妝。"
+  },
+  {
+    "id": "cm-012",
+    "jpName": "マシュマロフィニッシュパウダー ～Abloom～",
+    "zhName": "棉花糖透亮五色蜜粉餅 ～Abloom～",
+    "category": "蜜粉",
+    "price": 1034,
+    "shades": ["[01]ディアレストブーケ", "[02]サクラチュール", "[03]プルメリアリース"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_common_img_01.png",
+    "shadeImages": {
+      "[01]ディアレストブーケ": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_common_img_01.png"
+    },
+    "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+    "desc": "五色校色提亮蜜粉餅，混刷能修飾暗沉與膚色不均，呈現澄淨柔霧肌。"
+  },
+  {
+    "id": "cm-013",
+    "jpName": "マシュマロフィニッシュパウダー ～Abloom～ mini",
+    "zhName": "棉花糖透亮五色蜜粉餅 迷你版",
+    "category": "蜜粉",
+    "price": 880,
+    "shades": ["[01]ディアレストブーケ"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_common_img_01.png",
+    "shadeImages": {
+      "[01]ディアレストブーケ": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_common_img_01.png"
+    },
+    "url": "https://www.canmake.com/topics/detail/2604-01/",
+    "desc": "Abloom 五色柔霧蜜粉餅的迷你隨身版，方便外出補妝提亮。"
+  },
+  {
+    "id": "cm-014",
+    "jpName": "イルミネイティングフィニッシュパウダー ～Abloom～",
+    "zhName": "透亮光澤五色蜜粉餅 ～Abloom～",
+    "category": "蜜粉",
+    "price": 1034,
+    "shades": ["[01]ハイドレンジアガーデン"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_common_img_01.png",
+    "shadeImages": {
+      "[01]ハイドレンジアガーデン": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_common_img_01.png"
+    },
+    "url": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom/",
+    "desc": "添加細緻珠光的五色蜜粉餅，混刷打造透明感與光澤肌。"
+  },
+  {
+    "id": "cm-015",
+    "jpName": "イルミネイティングフィニッシュパウダー ～Abloom～ mini",
+    "zhName": "透亮光澤五色蜜粉餅 迷你版",
+    "category": "蜜粉",
+    "price": 880,
+    "shades": ["[01]ハイドレンジアガーデン"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_common_img_01.png",
+    "shadeImages": {
+      "[01]ハイドレンジアガーデン": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_common_img_01.png"
+    },
+    "url": "https://www.canmake.com/topics/detail/2604-01/",
+    "desc": "透亮光澤五色蜜粉餅的迷你版，輕巧好帶出門。"
+  },
+  {
+    "id": "cm-016",
+    "jpName": "シークレットビューティーパウダー",
+    "zhName": "心機透明美肌蜜粉餅",
+    "category": "蜜粉",
+    "price": 935,
+    "shades": ["[01]クリア", "[02]ナチュラル"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_55_common_img_001.png",
+    "shadeImages": {
+      "[01]クリア": "https://www.canmake.com/wp-content/uploads/2025/08/A03_55_common_img_001.png"
+    },
+    "url": "https://www.canmake.com/item/detail/secret-beauty-powder/",
+    "desc": "打造彷彿素顏般清透膚質的蜜粉餅，不泛白、不厚重，日常或居家保養後皆可使用。"
+  },
+  {
+    "id": "cm-017",
+    "jpName": "シルキールースモイストパウダー",
+    "zhName": "絲滑保濕蜜粉",
+    "category": "蜜粉",
+    "price": 968,
+    "shades": ["[01]シルキーベージュ"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_common_img_01.png",
+    "shadeImages": {
+      "[01]シルキーベージュ": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_common_img_01.png"
+    },
+    "url": "https://www.canmake.com/item/detail/silky-loose-moist-powder/",
+    "desc": "粉質細緻如絲綢的保濕散粉，柔焦毛孔、抑制黏膩並維持肌膚水潤感。"
+  },
+  {
+    "id": "cm-018",
+    "jpName": "クリアヴェールセッティングパウダー",
+    "zhName": "清透薄紗定妝蜜粉",
+    "category": "蜜粉",
+    "price": 1078,
+    "shades": ["[01]ミスティッククリア"],
+    "image": "https://www.canmake.com/wp-content/uploads/2026/03/CVSP_RGB.jpg",
+    "shadeImages": {
+      "[01]ミスティッククリア": "https://www.canmake.com/wp-content/uploads/2026/03/CVSP_RGB.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/clear-veil-setting-powder/",
+    "desc": "提升透明感並幫助定妝的蜜粉，兼顧防油光與保濕成分。"
+  },
+  {
+    "id": "cm-019",
+    "jpName": "パウダーチークス",
+    "zhName": "愛心浮雕單色腮紅",
+    "category": "腮紅",
+    "price": 660,
+    "shades": ["[P01]パワフルピンク", "[P02]リトルシャイピンク", "[P03]チアフルピーチ", "[P05]クラッシーモーヴピンク", "[P06]ジューシーコーラル", "[P40thx]キューティーベリー"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/83cad52c8f05cd835503ec0ada6b83af.jpg",
+    "shadeImages": {
+      "[P01]パワフルピンク": "https://www.canmake.com/wp-content/uploads/2025/08/83cad52c8f05cd835503ec0ada6b83af.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/powder-cheeks/",
+    "desc": "愛心壓紋設計搭配柔軟腮紅刷，清透顯色並帶有細膩光澤感。"
+  },
+  {
+    "id": "cm-020",
+    "jpName": "グロウフルールチークス",
+    "zhName": "花漾戀愛修容組 (五色花瓣腮紅)",
+    "category": "腮紅",
+    "price": 880,
+    "shades": ["[01]ピーチフルール", "[02]アプリコットフルール", "[17]いちごミルクフルール", "[18]ももホイップフルール", "[19]さくらんぼソーダフルール", "[20]バニラローズフルール"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_72_col01_img_01.jpg",
+    "shadeImages": {
+      "[01]ピーチフルール": "https://www.canmake.com/wp-content/uploads/2025/08/B00_72_col01_img_01.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/glow-fleur-cheeks/",
+    "desc": "五色花瓣漸層腮紅，粉質服貼不飛粉，打造水潤透明血色感。"
+  },
+  {
+    "id": "cm-021",
+    "jpName": "クリームチーク",
+    "zhName": "腮紅霜",
+    "category": "腮紅",
+    "price": 638,
+    "shades": ["[05]スウィートアプリコット", "[16]アーモンドテラコッタ", "[21]タンジェリンティー", "[23]キューピッドピンク", "[24]ピーチムース", "[25]さくらんぼホイップ"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/10/B00_69_col05_img_00.jpg",
+    "shadeImages": {
+      "[05]スウィートアプリコット": "https://www.canmake.com/wp-content/uploads/2025/10/B00_69_col05_img_00.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/cream-cheek/",
+    "desc": "霜狀轉粉感質地，自然融入雙頰呈現宛如原生紅潤的血色感。"
+  },
+  {
+    "id": "cm-022",
+    "jpName": "グラデーションチークス",
+    "zhName": "漸層腮紅打亮盤",
+    "category": "腮紅",
+    "price": 990,
+    "shades": ["[01]ベリーヨーグルト", "[02]モモミルクティー"],
+    "image": "https://www.canmake.com/wp-content/uploads/2026/02/GradationCheeks01_RGB.jpg",
+    "shadeImages": {
+      "[01]ベリーヨーグルト": "https://www.canmake.com/wp-content/uploads/2026/02/GradationCheeks01_RGB.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/gradation-cheeks/",
+    "desc": "結合血色感腮紅與細膩光澤打亮的漸層粉餅，可混刷或單色使用。"
+  },
+  {
+    "id": "cm-023",
+    "jpName": "むにゅっとハイライター",
+    "zhName": "生巧水光打亮霜",
+    "category": "修容／打亮",
+    "price": 638,
+    "shades": ["[01]ムーンライトジェム", "[02]ローズクォーツ", "[03]ウォームルチル", "[04]ブルートパーズ", "[05]アメジストブルーム", "[06]ピンクトパーズ"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col01_img_01-1.jpg",
+    "shadeImages": {
+      "[01]ムーンライトジェム": "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col01_img_01-1.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/munyutto-highlighter/",
+    "desc": "Q彈生巧質地，推開後乾爽服貼，細膩偏光珠光打造水光立體感。"
+  },
+  {
+    "id": "cm-024",
+    "jpName": "ムーングロウハイライター",
+    "zhName": "月光烘烤打亮餅",
+    "category": "修容／打亮",
+    "price": 880,
+    "shades": ["[01]ムーングロウホワイト", "[03]ムーングロウライラック"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A04_197_col01_img_01.jpg",
+    "shadeImages": {
+      "[01]ムーングロウホワイト": "https://www.canmake.com/wp-content/uploads/2025/08/A04_197_col01_img_01.jpg",
+      "[03]ムーングロウライラック": "https://www.canmake.com/wp-content/uploads/2025/11/1_SP_MGH_750x750.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/moon-glow-hightlighter/",
+    "desc": "烘烤製法保留珠光細膩亮度，打造如月光般柔和清透的光澤感。"
+  },
+  {
+    "id": "cm-025",
+    "jpName": "スタールミエールハイライター",
+    "zhName": "星璨光透液態打亮",
+    "category": "修容／打亮",
+    "price": 880,
+    "shades": ["[01]スターライト", "[01]スターダストホワイト"],
+    "image": "https://www.canmake.com/wp-content/uploads/2026/07/Star-Lumiere-Highlighter-01_RGB.jpg",
+    "shadeImages": {
+      "[01]スターライト": "https://www.canmake.com/wp-content/uploads/2026/07/Star-Lumiere-Highlighter-01_RGB.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/star-lumiere-highlighter/",
+    "desc": "輕點於顴骨、鼻樑或眼頭即可增添清澈星光感與立體度。"
+  },
+  {
+    "id": "cm-026",
+    "jpName": "シェーディングパウダー",
+    "zhName": "小顏修容餅",
+    "category": "修容／打亮",
+    "price": 748,
+    "shades": ["[01]デニッシュブラウン"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col01_img_01-1.jpg",
+    "shadeImages": {
+      "[01]デニッシュブラウン": "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col01_img_01-1.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/shading-powder/",
+    "desc": "自然融入膚色的修容陰影粉，附平刷可修飾臉部輪廓線條。"
+  },
+  {
+    "id": "cm-027",
+    "jpName": "ノーズシャドウメーカー",
+    "zhName": "雙色立體鼻影修容盤",
+    "category": "修容／打亮",
+    "price": 748,
+    "shades": ["[01]グレージュイエロー"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col01_img_01-1.jpg",
+    "shadeImages": {
+      "[01]グレージュイエロー": "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col01_img_01-1.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/nose-shadow-maker/",
+    "desc": "灰調陰影色搭配提亮色，專為自然鼻樑陰影與立體度設計。"
+  },
+  {
+    "id": "cm-028",
+    "jpName": "シルキースフレアイズ",
+    "zhName": "絲滑舒芙蕾四色眼影盤",
+    "category": "眼影",
+    "price": 825,
+    "shades": ["[07]ネクタリンオレンジ", "[10]スウィートラブレター"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col07_img_00-1.jpg",
+    "shadeImages": {
+      "[07]ネクタリンオレンジ": "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col07_img_00-1.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/silky-souffle-eyes/",
+    "desc": "如絲綢般滑順細緻的舒芙蕾四色眼影，透亮珠光疊擦不厚重。"
+  },
+  {
+    "id": "cm-029",
+    "jpName": "シルキースフレアイズ(マットタイプ)",
+    "zhName": "絲滑舒芙蕾四色眼影盤 (霧面版)",
+    "category": "眼影",
+    "price": 825,
+    "shades": ["[M02]チャイブリック", "[M06]リマグレージュ", "[M07]チュチュバレリーナ"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col07_img_00-1.jpg",
+    "shadeImages": {
+      "[M02]チャイブリック": "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col07_img_00-1.jpg"
+    },
+    "url": "https://www.canmake.com/item/category/cat03_01/",
+    "desc": "霧面質地結合細緻亮片，打造柔和不顯厚重的霧光眼妝。"
+  },
+  {
+    "id": "cm-030",
+    "jpName": "パーフェクトマルチアイズ",
+    "zhName": "完美霧面五色眼影盤",
+    "category": "眼影",
+    "price": 858,
+    "shades": ["[03]アンティークテラコッタ", "[05]アーモンドモカ", "[08]スリーズショコラ", "[09]ロゼパンナコッタ"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_20_col03_img_00-1.jpg",
+    "shadeImages": {
+      "[03]アンティークテラコッタ": "https://www.canmake.com/wp-content/uploads/2025/08/C01_20_col03_img_00-1.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/perfect-multi-eyes/",
+    "desc": "純霧面五色眼影盤，可用於眼影、眉粉與眼線，打造自然深邃眼妝。"
+  },
+  {
+    "id": "cm-031",
+    "jpName": "プティパレットアイズ",
+    "zhName": "口袋八色迷你眼影盤",
+    "category": "眼影",
+    "price": 1078,
+    "shades": ["[01]プリュムフラワー", "[03]ミニョンヌリボン"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col07_img_00-1.jpg",
+    "shadeImages": {
+      "[01]プリュムフラワー": "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col07_img_00-1.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/petit-palette-eyes/",
+    "desc": "掌心大小的八色眼影盤並附雙頭眼影棒，方便隨身攜帶變換眼妝。"
+  },
+  {
+    "id": "cm-032",
+    "jpName": "プティパレットアイズ(マットタイプ)",
+    "zhName": "口袋八色迷你眼影盤 (霧面版)",
+    "category": "眼影",
+    "price": 1078,
+    "shades": ["[M03]標準色"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col07_img_00-1.jpg",
+    "shadeImages": {
+      "[M03]標準色": "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col07_img_00-1.jpg"
+    },
+    "url": "https://www.canmake.com/item/category/cat03_01/",
+    "desc": "以霧面色調為主的八色口袋眼影盤，適合日常柔和眼妝與臥蠶陰影。"
+  },
+  {
+    "id": "cm-033",
+    "jpName": "プランぷくコーデアイズ",
+    "zhName": "臥蠶專屬四色眼影盤",
+    "category": "眼影",
+    "price": 792,
+    "shades": ["[01]アプリコットプランぷく", "[02]サクラプランぷく", "[03]ミルクティプランぷく", "[05]しゃぼんだまプランぷく"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_160_col01_img_01-1.jpg",
+    "shadeImages": {
+      "[01]アプリコットプランぷく": "https://www.canmake.com/wp-content/uploads/2025/08/C01_160_col01_img_01-1.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/plumpuku-coordinate-eyes/",
+    "desc": "結合霧面、珠光、亮片與血色影色的臥蠶專用盤，附雙頭刷具與眼影棒。"
+  },
+  {
+    "id": "cm-034",
+    "jpName": "プランぷくコーデアイズNeo",
+    "zhName": "臥蠶專屬四色眼影盤 Neo",
+    "category": "眼影",
+    "price": 792,
+    "shades": ["[N01]しらたまプランぷく"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_187_col01_img_00.jpg",
+    "shadeImages": {
+      "[N01]しらたまプランぷく": "https://www.canmake.com/wp-content/uploads/2025/08/C01_187_col01_img_00.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/plumpuku-coordinate-eyes-neo/",
+    "desc": "白感與珠光亮片比例更高的臥蠶盤，打造更明顯立體的臥蠶效果。"
+  },
+  {
+    "id": "cm-035",
+    "jpName": "プランぷくシェードアイズ",
+    "zhName": "淚袋陰影多效眼影盤",
+    "category": "眼影",
+    "price": 880,
+    "shades": ["[K01]標準色"],
+    "image": "https://www.canmake.com/wp-content/uploads/2026/10/Plumpuku-Shade-Eyes-K01_RGB.jpg",
+    "shadeImages": {
+      "[K01]標準色": "https://www.canmake.com/wp-content/uploads/2026/10/Plumpuku-Shade-Eyes-K01_RGB.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/plumpuku-shade-eyes/",
+    "desc": "專注勾勒自然下眼瞼陰影與提亮的多效眼影盤。"
+  },
+  {
+    "id": "cm-036",
+    "jpName": "ラメマニア",
+    "zhName": "璀璨大粒亮片雙色眼影",
+    "category": "眼影",
+    "price": 770,
+    "shades": ["[01]アプリコットピューレ", "[02]ピンクプードル", "[03]シュガーユニコーン"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_194_col01_img_01.jpg",
+    "shadeImages": {
+      "[01]アプリコットピューレ": "https://www.canmake.com/wp-content/uploads/2025/08/C01_194_col01_img_01.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/lame-mania/",
+    "desc": "高閃耀度大粒與小粒珠光雙色眼影，可點綴於眼皮中央或臥蠶增添水光閃爍感。"
+  },
+  {
+    "id": "cm-037",
+    "jpName": "ジュエリーシャドウベール",
+    "zhName": "珠寶光澤雙色眼影",
+    "category": "眼影",
+    "price": 660,
+    "shades": ["[01]イノセントクリスタル", "[06]バレリーナベージュ"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_16_col01_img_00-1.jpg",
+    "shadeImages": {
+      "[01]イノセントクリスタル": "https://www.canmake.com/wp-content/uploads/2025/08/C01_16_col01_img_00-1.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/jewelry-shadow-veil/",
+    "desc": "一盤包含小顆粒與大顆粒亮片，可疊擦在任何眼影上增添閃耀感。"
+  },
+  {
+    "id": "cm-038",
+    "jpName": "ラスティングマルチアイベース WP",
+    "zhName": "持久防水眼影打底膏",
+    "category": "眼影",
+    "price": 550,
+    "shades": ["[01]フロスティクリア"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_23_col01_img_01.jpg",
+    "shadeImages": {
+      "[01]フロスティクリア": "https://www.canmake.com/wp-content/uploads/2025/08/C01_23_col01_img_01.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/lasting-multi-eyebase-wp/",
+    "desc": "提升眼影顯色度與持妝力，防暈染與積線，塗抹後呈透明感不影響眼影色調。"
+  },
+  {
+    "id": "cm-039",
+    "jpName": "アイシャドウベース",
+    "zhName": "珠光眼影打底膏",
+    "category": "眼影",
+    "price": 550,
+    "shades": ["[PP]ピンクパール"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/EyeshadowBasePP_RGB.jpg",
+    "shadeImages": {
+      "[PP]ピンクパール": "https://www.canmake.com/wp-content/uploads/2025/08/EyeshadowBasePP_RGB.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/eyeshadow-base/",
+    "desc": "帶有粉紅珠光的眼影打底膏，幫助眼影服貼顯色並減少暗沉積線。"
+  },
+  {
+    "id": "cm-040",
+    "jpName": "クリーミータッチライナー",
+    "zhName": "激細滑順眼線膠筆",
+    "category": "眼線",
+    "price": 715,
+    "shades": ["[01]ディープブラック", "[02]ミディアムブラウン", "[04]ガーネットバーガンディ", "[11]クラウディーグレー", "[15]カプチーノピンク"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col01_img_00.jpg",
+    "shadeImages": {
+      "[01]ディープブラック": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col01_img_00.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/creamy-touch-liner/",
+    "desc": "1.5mm 極細筆芯，質地滑順好描繪，定型後抗水抗汗抗摩擦。"
+  },
+  {
+    "id": "cm-041",
+    "jpName": "ラスティングリキッドライナー",
+    "zhName": "持久極細眼線液筆",
+    "category": "眼線",
+    "price": 990,
+    "shades": ["[01]ブラック", "[10]標準色"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col01_img_00.jpg",
+    "shadeImages": {
+      "[01]ブラック": "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col01_img_00.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/lasting-liquid-liner/",
+    "desc": "0.1mm 極細筆尖，好控制粗細與眼尾線條，抗暈染持妝。"
+  },
+  {
+    "id": "cm-042",
+    "jpName": "スリムリキッドアイライナー",
+    "zhName": "極細短毛眼線液筆",
+    "category": "眼線",
+    "price": 990,
+    "shades": ["[01]ブラック"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_116_col01_img_01.jpg",
+    "shadeImages": {
+      "[01]ブラック": "https://www.canmake.com/wp-content/uploads/2025/08/C05_116_col01_img_01.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/slim-liquid-eyeliner/",
+    "desc": "短毛極細筆刷設計，穩定度高，方便新手或描繪睫毛根部空隙。"
+  },
+  {
+    "id": "cm-043",
+    "jpName": "ミューテッドチュールライナー",
+    "zhName": "透紗柔霧眼線液筆",
+    "category": "眼線",
+    "price": 1078,
+    "shades": ["[01]シアーブラック", "[02]シアーブラウン"],
+    "image": "https://www.canmake.com/wp-content/uploads/2026/03/Muted-Tulle-Liner-01_RGB.jpg",
+    "shadeImages": {
+      "[01]シアーブラック": "https://www.canmake.com/wp-content/uploads/2026/03/Muted-Tulle-Liner-01_RGB.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/muted-tulle-liner/",
+    "desc": "半透明柔霧感眼線液筆，線條自然柔和不生硬。"
+  },
+  {
+    "id": "cm-044",
+    "jpName": "エアリーエクステンションライナー",
+    "zhName": "輕盈延伸眼線膠筆",
+    "category": "眼線",
+    "price": 792,
+    "shades": ["[01]メイプルパンケーキ", "[02]ブルーベリースモア"],
+    "image": "https://www.canmake.com/wp-content/uploads/2026/07/Airy-Extension-Liner-01_RGB.jpg",
+    "shadeImages": {
+      "[01]メイプルパンケーキ": "https://www.canmake.com/wp-content/uploads/2026/07/Airy-Extension-Liner-01_RGB.jpg",
+      "[02]ブルーベリースモア": "https://www.canmake.com/wp-content/uploads/2026/08/2026_9_AEL_web_SP_0804.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/airy-extension-liner/",
+    "desc": "1×3mm 斜角扁平筆芯，適合描繪下眼瞼延伸線與自然陰影感。"
+  },
+  {
+    "id": "cm-045",
+    "jpName": "クイックラッシュカーラー",
+    "zhName": "睫毛捲翹定型液 (三用睫毛打底/透明/睫毛膏)",
+    "category": "睫毛膏",
+    "price": 748,
+    "shades": ["透明タイプ", "[BK]ブラック", "[BR]ブラウン"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/09/00_KV-10-1024x710.jpg",
+    "shadeImages": {
+      "透明タイプ": "https://www.canmake.com/wp-content/uploads/2025/09/00_KV-10-1024x710.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/quick-lash-curler/",
+    "desc": "可作睫毛打底、透明定型或單擦睫毛膏，幫助維持睫毛捲翹度。"
+  },
+  {
+    "id": "cm-046",
+    "jpName": "クイックラッシュカーラー セパレート",
+    "zhName": "睫毛捲翹定型液 (纖長分明版)",
+    "category": "睫毛膏",
+    "price": 748,
+    "shades": ["[01]クリア", "[02]ブラック", "[03]ブラウン"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/09/00_KV-10-1024x710.jpg",
+    "shadeImages": {
+      "[01]クリア": "https://www.canmake.com/wp-content/uploads/2025/09/00_KV-10-1024x710.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/quick-lash-curler-separate/",
+    "desc": "極細刷頭設計，刷出根根分明、不易結塊的自然睫毛妝感。"
+  },
+  {
+    "id": "cm-047",
+    "jpName": "クイックラッシュカーラー ER",
+    "zhName": "睫毛捲翹定型液 (溫水可卸版)",
+    "category": "睫毛膏",
+    "price": 748,
+    "shades": ["[01]クリア"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/09/00_KV-10-1024x710.jpg",
+    "shadeImages": {
+      "[01]クリア": "https://www.canmake.com/wp-content/uploads/2025/09/00_KV-10-1024x710.jpg"
+    },
+    "url": "https://www.canmake.com/topics/detail/311/",
+    "desc": "兼顧捲翹定型與溫水卸除便利性的款式（單擦或搭配溫水可卸睫毛膏時）。"
+  },
+  {
+    "id": "cm-048",
+    "jpName": "カールスナイパーマスカラ",
+    "zhName": "極細刷頭捲翹睫毛膏",
+    "category": "睫毛膏",
+    "price": 792,
+    "shades": ["[01]ブラック", "[02]ナチュラルブラウン", "[03]スウィートブラック"],
+    "image": "https://www.canmake.com/wp-content/uploads/2026/08/2026_9_CurlSniperMascara_HG_web_SP_0810.jpg",
+    "shadeImages": {
+      "[01]ブラック": "https://www.canmake.com/wp-content/uploads/2026/08/2026_9_CurlSniperMascara_HG_web_SP_0810.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/curl-sniper-mascara/",
+    "desc": "微彎極細先尖刷頭，眼頭、眼尾與下睫毛都能細緻刷到並維持捲翹。"
+  },
+  {
+    "id": "cm-049",
+    "jpName": "ゴクブトマスカラ",
+    "zhName": "濃密捲翹睫毛膏",
+    "category": "睫毛膏",
+    "price": 660,
+    "shades": ["[01]スーパーブラック", "[02]ビターブラウン"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_45_col01_img_00.jpg",
+    "shadeImages": {
+      "[01]スーパーブラック": "https://www.canmake.com/wp-content/uploads/2025/08/C02_45_col01_img_00.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/gokubuto-mascara/",
+    "desc": "疊擦可增加睫毛濃密感，防水防汗且可用溫水卸除。"
+  },
+  {
+    "id": "cm-050",
+    "jpName": "メタルックマスカラ",
+    "zhName": "極細金屬梳束感睫毛膏",
+    "category": "睫毛膏",
+    "price": 990,
+    "shades": ["[01]ブラック", "[03]スウィートブラック", "[04]ビターブラウン"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_180_col01_img_00.jpg",
+    "shadeImages": {
+      "[01]ブラック": "https://www.canmake.com/wp-content/uploads/2025/08/C02_180_col01_img_00.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/metalook-mascara/",
+    "desc": "不鏽鋼金屬梳刷頭，幫助梳理出根根分明的束感睫毛。"
+  },
+  {
+    "id": "cm-051",
+    "jpName": "梳（と）かせるマスカラリムーバー",
+    "zhName": "梳式睫毛卸除液",
+    "category": "睫毛膏",
+    "price": 550,
+    "shades": ["透明"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/12/Tokaseru-Mascara-Remover_RGB.jpg",
+    "shadeImages": {
+      "透明": "https://www.canmake.com/wp-content/uploads/2025/12/Tokaseru-Mascara-Remover_RGB.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/tokaseru-mascara-remover/",
+    "desc": "細密梳型刷頭，邊梳理邊溶解睫毛膏，減少卸妝時對睫毛的拉扯。"
+  },
+  {
+    "id": "cm-052",
+    "jpName": "フィットスタイラーアイブロウ",
+    "zhName": "三色立體柔霧眉粉盤",
+    "category": "眉彩",
+    "price": 880,
+    "shades": ["[01]ナチュラルブラウン"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_199_col01_img_01.jpg",
+    "shadeImages": {
+      "[01]ナチュラルブラウン": "https://www.canmake.com/wp-content/uploads/2025/08/C04_199_col01_img_01.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/fit-styler-eyebrow/",
+    "desc": "三色漸層眉粉，粉質服貼好暈染，打造自然柔和眉型。"
+  },
+  {
+    "id": "cm-053",
+    "jpName": "スタイリングエッジアイブロウ",
+    "zhName": "0.8mm極薄刀鋒眉筆",
+    "category": "眉彩",
+    "price": 770,
+    "shades": ["[01]ナチュラルブラウン"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_192_col01_img_00.jpg",
+    "shadeImages": {
+      "[01]ナチュラルブラウン": "https://www.canmake.com/wp-content/uploads/2025/08/C04_192_col01_img_00.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/styling-edge-eyebrow/",
+    "desc": "0.8mm 超薄筆芯，方便勾勒眉尾與模仿眉毛毛流。"
+  },
+  {
+    "id": "cm-054",
+    "jpName": "3in1アイブロウ",
+    "zhName": "三合一眉筆眉粉眉刷",
+    "category": "眉彩",
+    "price": 990,
+    "shades": ["[01]ナチュラルブラウン"],
+    "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_99_col01_img_01.jpg",
+    "shadeImages": {
+      "[01]ナチュラルブラウン": "https://www.canmake.com/wp-content/uploads/2025/08/C04_99_col01_img_01.jpg"
+    },
+    "url": "https://www.canmake.com/item/detail/3in1-eyebrow/",
+    "desc": "結合眉筆、眉粉與螺旋眉刷的三合一設計，外出補眉一支出門就夠。"
+  }
+]
